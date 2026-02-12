@@ -1,0 +1,167 @@
+/* ===== Container رئيسي ===== */
+.container {
+  width: 90%;
+  max-width: 1000px;
+  margin: 80px auto;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+  animation: fadeIn 1s ease-out;
+}
+
+/* ===== Cards Grid ===== */
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  justify-content: center;
+}
+
+/* ===== كل كارد ===== */
+.card {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(15px);
+  padding: 20px;
+  border-radius: 25px;
+  width: 260px;
+  box-shadow: 0 10px 35px rgba(0, 255, 255, 0.2);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px) scale(1.03);
+  box-shadow: 0 15px 50px rgba(0, 255, 255, 0.5);
+}
+
+/* ===== الصور داخل الكارد ===== */
+img {
+  width: 100%;
+  margin-top: 15px;
+  border-radius: 20px;
+  box-shadow: 0 5px 25px rgba(0, 255, 255, 0.3);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 35px rgba(0, 255, 255, 0.5);
+}
+
+/* ===== Code / JSON ===== */
+pre {
+  background: rgba(0, 0, 0, 0.75);
+  padding: 12px;
+  border-radius: 15px;
+  overflow-x: auto;
+  font-family: 'Courier New', monospace;
+  margin-top: 12px;
+  box-shadow: 0 5px 20px rgba(0, 255, 255, 0.2);
+  transition: transform 0.3s;
+}
+
+pre:hover {
+  transform: translateY(-3px);
+}
+
+/* ===== الأزرار ===== */
+button {
+  margin-top: 12px;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #00f0ff, #00c6ff);
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+button:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 8px 25px rgba(0, 255, 255, 0.5);
+}
+
+.delete-btn {
+  background: #ff4d4d;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.delete-btn:hover {
+  background: #ff1a1a;
+  transform: scale(1.05);
+}
+
+/* ===== Loader ===== */
+.loader {
+  width: 50px;
+  height: 50px;
+  margin: 40px auto;
+  border: 6px solid rgba(255, 255, 255, 0.3);
+  border-top: 6px solid #00f0ff;
+  border-radius: 50%;
+  animation: spin 1s linear infinite, pulse 1.5s ease-in-out infinite;
+}
+
+/* ===== Keyframes ===== */
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes pulse {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.1); opacity: 0.7; }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ================== Responsive ================== */
+
+/* تابلت صغير (≤ 768px) */
+@media (max-width: 768px) {
+  .card {
+    width: 45%;
+  }
+  .container {
+    padding: 15px;
+  }
+  pre {
+    font-size: 0.9rem;
+  }
+  button {
+    padding: 6px 12px;
+    font-size: 0.9rem;
+  }
+}
+
+/* موبايل (≤ 480px) */
+@media (max-width: 480px) {
+  .cards {
+    flex-direction: column;
+    gap: 15px;
+  }
+  .card {
+    width: 100%;
+  }
+  .container {
+    padding: 10px;
+    margin: 40px auto;
+  }
+  pre {
+    font-size: 0.85rem;
+  }
+  button {
+    width: 100%;
+    padding: 8px;
+    font-size: 0.85rem;
+  }
+}

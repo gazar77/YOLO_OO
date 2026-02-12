@@ -1,0 +1,545 @@
+/* ===== Page Header ===== */
+.page-header {
+    text-align: center;
+    padding: 80px 20px 60px;
+    background: linear-gradient(135deg, rgba(220, 20, 60, 0.1), rgba(33, 150, 243, 0.1));
+    border-radius: 30px;
+    margin: 40px auto;
+    max-width: 1100px;
+    animation: fadeIn 0.8s ease-out;
+}
+
+.page-header h1 {
+    font-size: 3.5rem;
+    background: linear-gradient(135deg, #dc143c, #ff1744);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 20px;
+    font-weight: 800;
+}
+
+.header-subtitle {
+    font-size: 1.3rem;
+    color: #b0b0b0;
+    line-height: 1.8;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* ===== Content Container ===== */
+.content-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* ===== Intro Section ===== */
+.intro-section {
+    margin: 60px 0;
+}
+
+.intro-card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(220, 20, 60, 0.3);
+    border-radius: 25px;
+    padding: 50px;
+    text-align: center;
+    animation: fadeInUp 0.8s ease-out;
+}
+
+.card-icon {
+    font-size: 5rem;
+    margin-bottom: 25px;
+    animation: pulse 2s ease-in-out infinite;
+}
+
+.intro-card h2 {
+    font-size: 2.5rem;
+    color: #ff1744;
+    margin-bottom: 25px;
+}
+
+.intro-card p {
+    font-size: 1.2rem;
+    line-height: 1.9;
+    color: #e0e0e0;
+}
+
+/* ===== Info Grid ===== */
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 30px;
+    margin: 60px 0;
+}
+
+.info-card {
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 25px;
+    padding: 40px;
+    transition: all 0.4s ease;
+    animation: fadeInUp 0.8s ease-out backwards;
+}
+
+.info-card:nth-child(1) {
+    animation-delay: 0.1s;
+}
+
+.info-card:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.info-card:nth-child(3) {
+    animation-delay: 0.3s;
+}
+
+.info-card:hover {
+    transform: translateY(-10px);
+    border-color: rgba(220, 20, 60, 0.5);
+    box-shadow: 0 20px 50px rgba(220, 20, 60, 0.3);
+}
+
+.info-icon {
+    font-size: 3.5rem;
+    margin-bottom: 20px;
+    display: inline-block;
+    transition: transform 0.4s ease;
+}
+
+.info-card:hover .info-icon {
+    transform: scale(1.2) rotate(10deg);
+}
+
+.info-card h3 {
+    font-size: 1.6rem;
+    color: #fff;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.info-card ul {
+    list-style: none;
+    padding: 0;
+}
+
+.info-card li {
+    padding: 12px 0;
+    padding-left: 30px;
+    position: relative;
+    color: #b0b0b0;
+    font-size: 1.05rem;
+    line-height: 1.6;
+}
+
+.info-card li::before {
+    content: '✓';
+    position: absolute;
+    left: 0;
+    color: #dc143c;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+/* ===== Procedure Section ===== */
+.procedure-section {
+    margin: 80px 0;
+    padding: 60px 40px;
+    background: rgba(255, 255, 255, 0.02);
+    border-radius: 30px;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 60px;
+    background: linear-gradient(135deg, #dc143c, #ff1744);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-weight: 800;
+}
+
+/* ===== Timeline ===== */
+.timeline {
+    position: relative;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.timeline::before {
+    content: '';
+    position: absolute;
+    left: 30px;
+    top: 0;
+    bottom: 0;
+    width: 3px;
+    background: linear-gradient(180deg, #dc143c, #ff1744);
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 50px;
+    padding-left: 80px;
+    animation: fadeInLeft 0.8s ease-out backwards;
+}
+
+.timeline-item:nth-child(1) {
+    animation-delay: 0.1s;
+}
+
+.timeline-item:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.timeline-item:nth-child(3) {
+    animation-delay: 0.3s;
+}
+
+.timeline-item:nth-child(4) {
+    animation-delay: 0.4s;
+}
+
+.timeline-item:nth-child(5) {
+    animation-delay: 0.5s;
+}
+
+@keyframes fadeInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.timeline-marker {
+    position: absolute;
+    left: 0;
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, #dc143c, #ff1744);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    font-weight: 800;
+    box-shadow: 0 5px 20px rgba(220, 20, 60, 0.5);
+    z-index: 1;
+}
+
+.timeline-content {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    padding: 30px;
+    transition: all 0.4s ease;
+}
+
+.timeline-content:hover {
+    transform: translateX(10px);
+    border-color: rgba(220, 20, 60, 0.5);
+    box-shadow: 0 10px 30px rgba(220, 20, 60, 0.3);
+}
+
+.timeline-content h3 {
+    font-size: 1.5rem;
+    color: #fff;
+    margin-bottom: 15px;
+}
+
+.timeline-content p {
+    color: #b0b0b0;
+    line-height: 1.7;
+    font-size: 1.05rem;
+}
+
+/* ===== Benefits & Risks Section ===== */
+.benefits-risks-section {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+    gap: 30px;
+    margin: 80px 0;
+}
+
+.benefits-card,
+.risks-card {
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(15px);
+    border-radius: 25px;
+    padding: 40px;
+    border: 2px solid;
+    transition: all 0.4s ease;
+}
+
+.benefits-card {
+    border-color: rgba(76, 175, 80, 0.5);
+}
+
+.benefits-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 50px rgba(76, 175, 80, 0.3);
+}
+
+.risks-card {
+    border-color: rgba(255, 152, 0, 0.5);
+}
+
+.risks-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 50px rgba(255, 152, 0, 0.3);
+}
+
+.benefits-card h2,
+.risks-card h2 {
+    font-size: 2rem;
+    margin-bottom: 25px;
+}
+
+.benefits-card ul,
+.risks-card ul {
+    list-style: none;
+    padding: 0;
+}
+
+.benefits-card li,
+.risks-card li {
+    padding: 12px 0;
+    padding-left: 30px;
+    position: relative;
+    color: #e0e0e0;
+    font-size: 1.05rem;
+    line-height: 1.6;
+}
+
+.benefits-card li::before {
+    content: '✓';
+    position: absolute;
+    left: 0;
+    color: #4caf50;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.risks-card li::before {
+    content: '⚠';
+    position: absolute;
+    left: 0;
+    font-size: 1.1rem;
+}
+
+.note {
+    margin-top: 20px;
+    padding: 15px;
+    background: rgba(33, 150, 243, 0.1);
+    border-left: 4px solid #2196f3;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    color: #b0b0b0;
+}
+
+/* ===== Recovery Section ===== */
+.recovery-section {
+    margin: 80px 0;
+}
+
+.recovery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.recovery-card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    padding: 35px;
+    text-align: center;
+    transition: all 0.4s ease;
+}
+
+.recovery-card:hover {
+    transform: translateY(-10px);
+    border-color: rgba(220, 20, 60, 0.5);
+    box-shadow: 0 15px 40px rgba(220, 20, 60, 0.3);
+}
+
+.recovery-icon {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.recovery-card h3 {
+    font-size: 1.4rem;
+    color: #fff;
+    margin-bottom: 15px;
+}
+
+.recovery-card p {
+    color: #b0b0b0;
+    line-height: 1.7;
+    font-size: 1rem;
+}
+
+/* ===== CTA Section ===== */
+.cta-section {
+    text-align: center;
+    margin: 80px 0;
+    padding: 60px 40px;
+    background: linear-gradient(135deg, rgba(220, 20, 60, 0.1), rgba(33, 150, 243, 0.1));
+    border-radius: 30px;
+}
+
+.cta-section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+    color: #fff;
+}
+
+.cta-buttons {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.btn-primary,
+.btn-secondary {
+    padding: 15px 35px;
+    border-radius: 50px;
+    font-size: 1.1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.4s ease;
+    border: none;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #dc143c, #ff1744);
+    color: white;
+    box-shadow: 0 5px 25px rgba(220, 20, 60, 0.5);
+}
+
+.btn-primary:hover {
+    transform: translateY(-3px) scale(1.05);
+    box-shadow: 0 10px 35px rgba(220, 20, 60, 0.7);
+}
+
+.btn-secondary {
+    background: transparent;
+    color: white;
+    border: 2px solid rgba(220, 20, 60, 0.5);
+}
+
+.btn-secondary:hover {
+    background: rgba(220, 20, 60, 0.1);
+    border-color: #dc143c;
+    transform: translateY(-3px);
+}
+
+/* ===== Animations ===== */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ===== Responsive Design ===== */
+@media (max-width: 768px) {
+    .page-header h1 {
+        font-size: 2.5rem;
+    }
+
+    .header-subtitle {
+        font-size: 1.1rem;
+    }
+
+    .intro-card {
+        padding: 35px 25px;
+    }
+
+    .info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .benefits-risks-section {
+        grid-template-columns: 1fr;
+    }
+
+    .timeline::before {
+        left: 20px;
+    }
+
+    .timeline-item {
+        padding-left: 60px;
+    }
+
+    .timeline-marker {
+        width: 45px;
+        height: 45px;
+        font-size: 1.2rem;
+    }
+
+    .cta-buttons {
+        flex-direction: column;
+    }
+
+    .btn-primary,
+    .btn-secondary {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .page-header {
+        padding: 60px 20px 40px;
+    }
+
+    .page-header h1 {
+        font-size: 2rem;
+    }
+
+    .intro-card {
+        padding: 25px 20px;
+    }
+
+    .card-icon {
+        font-size: 3.5rem;
+    }
+
+    .procedure-section {
+        padding: 40px 20px;
+    }
+
+    .recovery-grid {
+        grid-template-columns: 1fr;
+    }
+}

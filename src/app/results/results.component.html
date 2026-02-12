@@ -1,0 +1,28 @@
+<div class="container">
+  <h2>نتيجة التحليل</h2>
+
+  <!-- Loader -->
+  <div *ngIf="loading" class="loader"></div>
+
+  <!-- Card -->
+  <div *ngIf="!loading && result" class="card">
+    <h3>{{ result.date ? (result.date | date:'short') : 'النتيجة الأخيرة' }}</h3>
+
+    <!-- الصورة -->
+    <img *ngIf="resultImage" [src]="resultImage" alt="Annotated Image" />
+
+    <!-- قائمة الديتكشن -->
+    <div class="detections" *ngIf="result.detections?.length > 0">
+      <h4>Detections:</h4>
+      <ul>
+       <li *ngFor="let det of result.detections">
+  {{ det.name }} - {{ det.confidence | percent:'1.2-2' }}
+</li>
+      </ul>
+    </div>
+  </div>
+
+  <div *ngIf="!loading && (!result || result.detections?.length === 0)">
+    <p>لا توجد نتائج حالياً</p>
+  </div>
+</div>

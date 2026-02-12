@@ -1,0 +1,360 @@
+/* ===== Container ===== */
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 80px auto;
+  padding: 50px;
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 30px;
+  color: #fff;
+  box-shadow: 0 15px 50px rgba(0, 0, 0, 0.6);
+  animation: fadeIn 0.8s ease-out;
+}
+
+/* ===== Header Section ===== */
+.header-section {
+  text-align: center;
+  margin-bottom: 60px;
+  padding-bottom: 40px;
+  border-bottom: 2px solid rgba(220, 20, 60, 0.3);
+}
+
+.header-icon {
+  font-size: 5rem;
+  margin-bottom: 20px;
+  animation: pulse 2s ease-in-out infinite;
+}
+
+.header-section h1 {
+  font-size: 3rem;
+  background: linear-gradient(135deg, #dc143c, #ff1744);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 20px;
+  font-weight: 800;
+}
+
+.subtitle {
+  font-size: 1.3rem;
+  color: #b0b0b0;
+  line-height: 1.8;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* ===== Project Info ===== */
+.project-info {
+  margin: 50px 0;
+  padding: 40px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 20px;
+  border-left: 4px solid #dc143c;
+}
+
+.project-info h2 {
+  font-size: 2rem;
+  color: #ff1744;
+  margin-bottom: 20px;
+}
+
+.project-info p {
+  font-size: 1.15rem;
+  line-height: 1.9;
+  color: #e0e0e0;
+}
+
+/* ===== Features Section ===== */
+.features-section {
+  margin: 60px 0;
+}
+
+.features-section h2 {
+  font-size: 2.2rem;
+  text-align: center;
+  color: #ff1744;
+  margin-bottom: 40px;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+.feature-item {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  padding: 30px;
+  text-align: center;
+  transition: all 0.4s ease;
+}
+
+.feature-item:hover {
+  transform: translateY(-10px);
+  border-color: rgba(220, 20, 60, 0.5);
+  box-shadow: 0 15px 40px rgba(220, 20, 60, 0.3);
+}
+
+.feature-icon {
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+.feature-item h3 {
+  font-size: 1.4rem;
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+.feature-item p {
+  color: #b0b0b0;
+  line-height: 1.6;
+}
+
+/* ===== Tech Section ===== */
+.tech-section {
+  margin: 60px 0;
+  padding: 40px;
+  background: rgba(255, 255, 255, 0.02);
+  border-radius: 25px;
+}
+
+.tech-section h2 {
+  font-size: 2.2rem;
+  text-align: center;
+  color: #ff1744;
+  margin-bottom: 40px;
+}
+
+.tech-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+.tech-item {
+  background: rgba(255, 255, 255, 0.05);
+  border: 2px solid rgba(33, 150, 243, 0.3);
+  border-radius: 20px;
+  padding: 35px;
+  transition: all 0.4s ease;
+}
+
+.tech-item:hover {
+  transform: translateY(-5px);
+  border-color: rgba(33, 150, 243, 0.7);
+  box-shadow: 0 15px 40px rgba(33, 150, 243, 0.3);
+}
+
+.tech-item h3 {
+  font-size: 1.6rem;
+  color: #2196f3;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.tech-item ul {
+  list-style: none;
+  padding: 0;
+}
+
+.tech-item li {
+  padding: 10px 0 10px 30px;
+  position: relative;
+  color: #e0e0e0;
+  font-size: 1.05rem;
+}
+
+.tech-item li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: #2196f3;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+/* ===== Team Section ===== */
+.team-section {
+  margin: 60px 0;
+}
+
+.team-section h2 {
+  font-size: 2.2rem;
+  text-align: center;
+  color: #ff1744;
+  margin-bottom: 40px;
+}
+
+.team-info {
+  display: flex;
+  justify-content: center;
+}
+
+.supervisor {
+  background: linear-gradient(135deg, rgba(220, 20, 60, 0.1), rgba(33, 150, 243, 0.1));
+  border: 2px solid rgba(220, 20, 60, 0.5);
+  border-radius: 25px;
+  padding: 40px 60px;
+  text-align: center;
+  max-width: 400px;
+  transition: all 0.4s ease;
+}
+
+.supervisor:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 50px rgba(220, 20, 60, 0.4);
+}
+
+.supervisor-icon {
+  font-size: 4rem;
+  margin-bottom: 20px;
+}
+
+.supervisor h3 {
+  font-size: 1.2rem;
+  color: #b0b0b0;
+  margin-bottom: 10px;
+}
+
+.supervisor-name {
+  font-size: 2rem;
+  font-weight: 800;
+  background: linear-gradient(135deg, #dc143c, #ff1744);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 10px;
+}
+
+.supervisor-role {
+  font-size: 1.1rem;
+  color: #b0b0b0;
+}
+
+/* ===== CTA Section ===== */
+.cta-section {
+  margin: 60px 0 0;
+  padding: 50px;
+  background: linear-gradient(135deg, rgba(220, 20, 60, 0.1), rgba(33, 150, 243, 0.1));
+  border-radius: 25px;
+  text-align: center;
+}
+
+.cta-section h2 {
+  font-size: 2.5rem;
+  color: #fff;
+  margin-bottom: 15px;
+}
+
+.cta-section p {
+  font-size: 1.2rem;
+  color: #b0b0b0;
+  margin-bottom: 30px;
+}
+
+.cta-button {
+  padding: 16px 40px;
+  border: none;
+  border-radius: 50px;
+  background: linear-gradient(135deg, #dc143c, #ff1744);
+  color: white;
+  font-size: 1.2rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.4s ease;
+  box-shadow: 0 5px 25px rgba(220, 20, 60, 0.5);
+}
+
+.cta-button:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 10px 35px rgba(220, 20, 60, 0.7);
+}
+
+/* ===== Animations ===== */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulse {
+
+  0%,
+  100% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(1.1);
+  }
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .container {
+    padding: 35px 25px;
+    margin: 60px auto;
+  }
+
+  .header-section h1 {
+    font-size: 2.2rem;
+  }
+
+  .subtitle {
+    font-size: 1.1rem;
+  }
+
+  .features-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .tech-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .supervisor {
+    padding: 30px 40px;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 25px 20px;
+    margin: 40px auto;
+  }
+
+  .header-section h1 {
+    font-size: 1.8rem;
+  }
+
+  .header-icon {
+    font-size: 3.5rem;
+  }
+
+  .project-info {
+    padding: 25px;
+  }
+
+  .cta-section {
+    padding: 35px 25px;
+  }
+
+  .supervisor {
+    padding: 25px 30px;
+  }
+
+  .supervisor-name {
+    font-size: 1.6rem;
+  }
+}

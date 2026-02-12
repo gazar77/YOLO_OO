@@ -1,0 +1,117 @@
+/* ===== Container رئيسي ===== */
+.container {
+  max-width: 600px;
+  margin: 80px auto;
+  padding: 35px;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(15px);
+  border-radius: 25px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.6);
+  color: #fff;
+  text-align: center;
+  animation: fadeIn 1s ease-out;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ===== كل كارد ===== */
+.card {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(15px);
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0, 255, 255, 0.3);
+  margin-top: 20px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px) scale(1.02);
+  box-shadow: 0 20px 50px rgba(0, 255, 255, 0.5);
+}
+
+/* ===== الصور داخل الكارد ===== */
+img {
+  width: 100%;
+  margin-top: 20px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 255, 255, 0.3);
+  transition: transform 0.4s, box-shadow 0.4s;
+}
+
+img:hover {
+  transform: scale(1.03);
+  box-shadow: 0 15px 40px rgba(0, 255, 255, 0.5);
+}
+
+/* ===== Detections ===== */
+.detections {
+  margin-top: 15px;
+  text-align: left;
+}
+
+.detections ul {
+  padding-left: 20px;
+  list-style-type: disc;
+}
+
+.detections li {
+  margin-bottom: 6px;
+}
+
+/* ===== Loader ===== */
+.loader {
+  width: 50px;
+  height: 50px;
+  margin: 40px auto;
+  border: 6px solid rgba(255, 255, 255, 0.3);
+  border-top: 6px solid #00f0ff;
+  border-radius: 50%;
+  animation: spin 1s linear infinite, pulse 1.5s ease-in-out infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes pulse {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.1); opacity: 0.7; }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ================== Responsive ================== */
+
+/* تابلت صغير (≤ 768px) */
+@media (max-width: 768px) {
+  .container {
+    padding: 25px;
+    margin: 60px auto;
+  }
+  .card {
+    padding: 20px;
+  }
+  .detections ul {
+    padding-left: 15px;
+  }
+}
+
+/* موبايل (≤ 480px) */
+@media (max-width: 480px) {
+  .container {
+    padding: 15px;
+    margin: 40px auto;
+  }
+  .card {
+    padding: 15px;
+  }
+  img {
+    margin-top: 15px;
+  }
+  .detections ul {
+    padding-left: 10px;
+  }
+}

@@ -1,0 +1,20 @@
+<div class="container">
+  <h2>CardioScan - Stenosis Detection</h2>
+
+  <label class="upload-box">
+    <span>اضغط لرفع صورة الأشعة</span>
+    <input type="file" (change)="onFileSelected($event)" hidden accept="image/*">
+  </label>
+
+  <div *ngIf="previewImage" class="preview-container">
+    <img [src]="previewImage" class="preview-img" />
+    <button (click)="sendImage()" [disabled]="loading" class="analyze-btn">
+      {{ loading ? 'جاري التحليل...' : 'بدء التحليل الذكي' }}
+    </button>
+  </div>
+
+  <div class="loader-container" *ngIf="loading">
+    <div class="loader"></div>
+    <p>يتم الآن معالجة الصورة باستخدام YOLOv11...</p>
+  </div>
+</div>

@@ -1,0 +1,33 @@
+<div class="container">
+  <h2>History of Analyses</h2>
+
+  <!-- Loader -->
+  <div *ngIf="loading" class="loader"></div>
+
+  <!-- Cards -->
+  <div class="cards" *ngIf="!loading && history.length > 0">
+    <div class="card" *ngFor="let item of history">
+      <h3>{{ item.date | date:'short' }}</h3>
+
+      <img *ngIf="item.annotated_image_url" [src]="'http://127.0.0.1:8000' + item.annotated_image_url" alt="Result Image" />
+
+      <div class="detections">
+        <h4>Detections:</h4>
+        <ul>
+          <li *ngFor="let det of item.detections">
+            {{ det.class }} - {{ det.confidence | percent:'1.0-0' }}
+          </li>
+        </ul>
+      </div>
+
+      <!-- زر حذف فردي لكل كارت -->
+      <button class="delete-btn" (click)="deleteHistoryItem(item.id)">
+        🗑️ حذف هذا التحليل
+      </button>
+    </div>
+  </div>
+
+  <div *ngIf="!loading && history.length === 0">
+    <p>No history available yet.</p>
+  </div>
+</div>
