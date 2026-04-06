@@ -1,33 +1,52 @@
-<div class="container">
-  <h2>History of Analyses</h2>
-
-  <!-- Loader -->
-  <div *ngIf="loading" class="loader"></div>
-
-  <!-- Cards -->
-  <div class="cards" *ngIf="!loading && history.length > 0">
-    <div class="card" *ngFor="let item of history">
-      <h3>{{ item.date | date:'short' }}</h3>
-
-      <img *ngIf="item.annotated_image_url" [src]="'http://127.0.0.1:8000' + item.annotated_image_url" alt="Result Image" />
-
-      <div class="detections">
-        <h4>Detections:</h4>
-        <ul>
-          <li *ngFor="let det of item.detections">
-            {{ det.class }} - {{ det.confidence | percent:'1.0-0' }}
-          </li>
-        </ul>
-      </div>
-
-      <!-- زر حذف فردي لكل كارت -->
-      <button class="delete-btn" (click)="deleteHistoryItem(item.id)">
-        🗑️ حذف هذا التحليل
-      </button>
+<div class="medical-hero-wrapper custom-header">
+    <div class="medical-hero">
+        <div class="hero-content" style="text-align: center;">
+            <span class="pulse-badge" style="margin: 0 auto 20px;">
+                <span class="pulse-dot"></span> السجل الطبي
+            </span>
+            <h1 class="hero-title" style="font-size: 3rem;">سجل الفحوصات السابقة</h1>
+        </div>
     </div>
-  </div>
+</div>
 
-  <div *ngIf="!loading && history.length === 0">
-    <p>No history available yet.</p>
-  </div>
+<div class="services-container">
+    
+    <div class="processing-state" *ngIf="loading">
+        <div class="loader-ring"></div>
+        <h3>يتم تحميل الدفاتر الطبية...</h3>
+    </div>
+
+    <div class="upload-zone-wrapper text-center" *ngIf="!loading && history.length === 0">
+        <div class="upload-icon">📂</div>
+        <h3 style="color: var(--primary-navy);">لا توجد فحوصات سابقة</h3>
+        <p class="muted-text">عندما تقوم بإجراء تحليلات باستخدام الذكاء الاصطناعي، سيتم حفظ سجلها هنا تلقائياً لتقارنها لاحقاً.</p>
+        <button routerLink="/upload" class="action-btn primary-action mt-3">تشخيص أول صورة الآن</button>
+    </div>
+
+    <div class="services-grid" *ngIf="!loading && history.length > 0">
+        <div class="history-card" *ngFor="let item of history">
+            <div class="history-image-wrap">
+                <img *ngIf="item.annotated_image_url" [src]="'http://127.0.0.1:8000' + item.annotated_image_url" alt="Historical Result" />
+            </div>
+            
+            <div class="history-details">
+                <div class="history-date text-muted">
+                    🕒 {{ item.date | date:'short' }}
+                </div>
+                
+                <h4 style="margin: 15px 0;">أبرز الاكتشافات:</h4>
+                <div class="history-detections">
+                    <div class="history-badge" *ngFor="let det of item.detections">
+                        <strong>{{ det.class }}</strong> <span style="background: white; padding: 2px 6px; border-radius: 10px; font-size: 0.8rem; margin-right: 5px;">{{ det.confidence | percent:'1.0-0' }}</span>
+                    </div>
+                </div>
+
+                <div class="history-actions" style="margin-top: 25px; border-top: 1px solid rgba(26,43,76,0.1); padding-top: 15px; display:flex; justify-content: flex-end;">
+                    <button class="delete-btn" (click)="deleteHistoryItem(item.id)">
+                        🗑️ إزالة من السجل
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
 </div>

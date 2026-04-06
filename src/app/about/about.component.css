@@ -4,11 +4,11 @@
   max-width: 1100px;
   margin: 80px auto;
   padding: 50px;
-  background: rgba(255, 255, 255, 0.03);
+  background: var(--bg-card);
   backdrop-filter: blur(20px);
   border: 1px solid rgba(255, 255, 255, 0.1);
   border-radius: 30px;
-  color: #fff;
+  color: var(--primary-navy);
   box-shadow: 0 15px 50px rgba(0, 0, 0, 0.6);
   animation: fadeIn 0.8s ease-out;
 }
@@ -18,7 +18,7 @@
   text-align: center;
   margin-bottom: 60px;
   padding-bottom: 40px;
-  border-bottom: 2px solid rgba(220, 20, 60, 0.3);
+  border-bottom: 2px solid rgba(217, 42, 54, 0.3);
 }
 
 .header-icon {
@@ -29,7 +29,7 @@
 
 .header-section h1 {
   font-size: 3rem;
-  background: linear-gradient(135deg, #dc143c, #ff1744);
+  background: linear-gradient(135deg, var(--primary-red), var(--primary-red));
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -39,7 +39,7 @@
 
 .subtitle {
   font-size: 1.3rem;
-  color: #b0b0b0;
+  color: var(--text-muted);
   line-height: 1.8;
   max-width: 800px;
   margin: 0 auto;
@@ -49,21 +49,21 @@
 .project-info {
   margin: 50px 0;
   padding: 40px;
-  background: rgba(255, 255, 255, 0.05);
+  background: rgba(26, 43, 76, 0.05);
   border-radius: 20px;
-  border-left: 4px solid #dc143c;
+  border-left: 4px solid var(--primary-red);
 }
 
 .project-info h2 {
   font-size: 2rem;
-  color: #ff1744;
+  color: var(--primary-red);
   margin-bottom: 20px;
 }
 
 .project-info p {
   font-size: 1.15rem;
   line-height: 1.9;
-  color: #e0e0e0;
+  color: var(--text-muted);
 }
 
 /* ===== Features Section ===== */
@@ -74,7 +74,7 @@
 .features-section h2 {
   font-size: 2.2rem;
   text-align: center;
-  color: #ff1744;
+  color: var(--primary-red);
   margin-bottom: 40px;
 }
 
@@ -85,7 +85,7 @@
 }
 
 .feature-item {
-  background: rgba(255, 255, 255, 0.05);
+  background: rgba(26, 43, 76, 0.05);
   border: 1px solid rgba(255, 255, 255, 0.1);
   border-radius: 20px;
   padding: 30px;
@@ -95,8 +95,8 @@
 
 .feature-item:hover {
   transform: translateY(-10px);
-  border-color: rgba(220, 20, 60, 0.5);
-  box-shadow: 0 15px 40px rgba(220, 20, 60, 0.3);
+  border-color: rgba(217, 42, 54, 0.5);
+  box-shadow: 0 15px 40px rgba(217, 42, 54, 0.3);
 }
 
 .feature-icon {
@@ -106,12 +106,12 @@
 
 .feature-item h3 {
   font-size: 1.4rem;
-  color: #fff;
+  color: var(--primary-navy);
   margin-bottom: 10px;
 }
 
 .feature-item p {
-  color: #b0b0b0;
+  color: var(--text-muted);
   line-height: 1.6;
 }
 
@@ -126,7 +126,7 @@
 .tech-section h2 {
   font-size: 2.2rem;
   text-align: center;
-  color: #ff1744;
+  color: var(--primary-red);
   margin-bottom: 40px;
 }
 
@@ -137,7 +137,7 @@
 }
 
 .tech-item {
-  background: rgba(255, 255, 255, 0.05);
+  background: rgba(26, 43, 76, 0.05);
   border: 2px solid rgba(33, 150, 243, 0.3);
   border-radius: 20px;
   padding: 35px;
@@ -165,7 +165,7 @@
 .tech-item li {
   padding: 10px 0 10px 30px;
   position: relative;
-  color: #e0e0e0;
+  color: var(--text-muted);
   font-size: 1.05rem;
 }
 
@@ -186,7 +186,7 @@
 .team-section h2 {
   font-size: 2.2rem;
   text-align: center;
-  color: #ff1744;
+  color: var(--primary-red);
   margin-bottom: 40px;
 }
 
@@ -196,8 +196,8 @@
 }
 
 .supervisor {
-  background: linear-gradient(135deg, rgba(220, 20, 60, 0.1), rgba(33, 150, 243, 0.1));
-  border: 2px solid rgba(220, 20, 60, 0.5);
+  background: linear-gradient(135deg, rgba(217, 42, 54, 0.1), rgba(33, 150, 243, 0.1));
+  border: 2px solid rgba(217, 42, 54, 0.5);
   border-radius: 25px;
   padding: 40px 60px;
   text-align: center;
@@ -207,7 +207,7 @@
 
 .supervisor:hover {
   transform: translateY(-10px);
-  box-shadow: 0 20px 50px rgba(220, 20, 60, 0.4);
+  box-shadow: 0 20px 50px rgba(217, 42, 54, 0.4);
 }
 
 .supervisor-icon {
@@ -217,14 +217,14 @@
 
 .supervisor h3 {
   font-size: 1.2rem;
-  color: #b0b0b0;
+  color: var(--text-muted);
   margin-bottom: 10px;
 }
 
 .supervisor-name {
   font-size: 2rem;
   font-weight: 800;
-  background: linear-gradient(135deg, #dc143c, #ff1744);
+  background: linear-gradient(135deg, var(--primary-red), var(--primary-red));
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -233,27 +233,27 @@
 
 .supervisor-role {
   font-size: 1.1rem;
-  color: #b0b0b0;
+  color: var(--text-muted);
 }
 
 /* ===== CTA Section ===== */
 .cta-section {
   margin: 60px 0 0;
   padding: 50px;
-  background: linear-gradient(135deg, rgba(220, 20, 60, 0.1), rgba(33, 150, 243, 0.1));
+  background: linear-gradient(135deg, rgba(217, 42, 54, 0.1), rgba(33, 150, 243, 0.1));
   border-radius: 25px;
   text-align: center;
 }
 
 .cta-section h2 {
   font-size: 2.5rem;
-  color: #fff;
+  color: var(--primary-navy);
   margin-bottom: 15px;
 }
 
 .cta-section p {
   font-size: 1.2rem;
-  color: #b0b0b0;
+  color: var(--text-muted);
   margin-bottom: 30px;
 }
 
@@ -261,18 +261,18 @@
   padding: 16px 40px;
   border: none;
   border-radius: 50px;
-  background: linear-gradient(135deg, #dc143c, #ff1744);
+  background: linear-gradient(135deg, var(--primary-red), var(--primary-red));
   color: white;
   font-size: 1.2rem;
   font-weight: 700;
   cursor: pointer;
   transition: all 0.4s ease;
-  box-shadow: 0 5px 25px rgba(220, 20, 60, 0.5);
+  box-shadow: 0 5px 25px rgba(217, 42, 54, 0.5);
 }
 
 .cta-button:hover {
   transform: translateY(-3px) scale(1.05);
-  box-shadow: 0 10px 35px rgba(220, 20, 60, 0.7);
+  box-shadow: 0 10px 35px rgba(217, 42, 54, 0.7);
 }
 
 /* ===== Animations ===== */

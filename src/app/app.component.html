@@ -1,15 +1,24 @@
 <nav class="navbar">
-  <h3 routerLink="/home">AngioDetect</h3>
-  <div class="links">
-    <a routerLink="/home">الرئيسية</a>
-    <a routerLink="/what-is-catheterization">ما هي القسطرة؟</a>
-    <a routerLink="/catheterization-types">الأنواع</a>
-    <a routerLink="/ai-detection">الذكاء الاصطناعي</a>
-    <a routerLink="/treatment-methods">العلاج</a>
-    <a routerLink="/upload">التحليل</a>
-    <a routerLink="/results">النتائج</a>
-    <a routerLink="/history">السجل</a>
-    <a routerLink="/about">عن المشروع</a>
+  <div class="nav-brand">
+    <img src="logo.jpeg" alt="AngioLens Logo" class="logo brand-logo" routerLink="/home">
+  </div>
+  
+  <button class="hamburger" (click)="toggleMenu()" [class.is-active]="isMenuOpen">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+
+  <div class="links" [class.active]="isMenuOpen">
+    <a routerLink="/home" (click)="closeMenu()">الرئيسية</a>
+    <a routerLink="/what-is-catheterization" (click)="closeMenu()">ما هي القسطرة؟</a>
+    <a routerLink="/catheterization-types" (click)="closeMenu()">الأنواع</a>
+    <a routerLink="/ai-detection" (click)="closeMenu()">الذكاء الاصطناعي</a>
+    <a routerLink="/treatment-methods" (click)="closeMenu()">العلاج</a>
+    <a routerLink="/upload" (click)="closeMenu()">التحليل</a>
+    <a routerLink="/results" (click)="closeMenu()">النتائج</a>
+    <a routerLink="/history" (click)="closeMenu()">السجل</a>
+    <a routerLink="/about" (click)="closeMenu()">عن المشروع</a>
   </div>
 </nav>
 <router-outlet></router-outlet>

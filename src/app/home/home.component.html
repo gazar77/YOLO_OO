@@ -1,135 +1,149 @@
-<div class="hero-section">
-    <div class="hero-content">
-        <div class="hero-icon">
-            <svg width="120" height="120" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path
-                    d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"
-                    stroke="url(#gradient)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-                    fill="none" />
-                <defs>
-                    <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="100%">
-                        <stop offset="0%" style="stop-color:#dc143c;stop-opacity:1" />
-                        <stop offset="100%" style="stop-color:#ff1744;stop-opacity:1" />
-                    </linearGradient>
-                </defs>
-            </svg>
+<div class="medical-hero-wrapper">
+    <div class="medical-hero">
+        <div class="hero-content">
+            <span class="pulse-badge">
+                <span class="pulse-dot"></span> نظام الذكاء الاصطناعي الأحدث
+            </span>
+            <h1 class="hero-title">Angio<span class="highlight">Lens</span></h1>
+            <p class="hero-desc">
+                النظام الأذكى والأدق عالمياً للكشف المبكر عن تضييق الشرايين القلبية. يجمع بين تقنيات YOLOv المتقدمة والخبرة الطبية ليوفر لك تقييماً فورياً بأعلى مقاييس الجودة والدقة التقنية.
+            </p>
+            <div class="hero-actions">
+                <button routerLink="/upload" class="action-btn primary-action">
+                    ابدأ التحليل الآن 
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                        <path d="M5 12h14M12 5l7 7-7 7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+                <button routerLink="/treatment-methods" class="action-btn secondary-action">
+                    طرق العلاج
+                </button>
+            </div>
+            
+            <div class="trust-metrics">
+                <div class="trust-item">
+                    <h4>98%</h4>
+                    <p>دقة الكشف</p>
+                </div>
+                <div class="trust-divider"></div>
+                <div class="trust-item">
+                    <h4>&lt;30s</h4>
+                    <p>سرعة التحليل</p>
+                </div>
+                <div class="trust-divider"></div>
+                <div class="trust-item">
+                    <h4>AI</h4>
+                    <p>YOLOv</p>
+                </div>
+            </div>
         </div>
-
-        <h1 class="hero-title">AngioDetect AI</h1>
-        <p class="hero-subtitle">نظام ذكي للكشف عن تضييق الشرايين القلبية باستخدام الذكاء الاصطناعي</p>
-
-        <div class="hero-stats">
-            <div class="stat-card">
-                <div class="stat-number">98%</div>
-                <div class="stat-label">دقة الكشف</div>
+        <div class="hero-visual">
+            <!-- New Generated Premium Hero - Fixed Path -->
+            <img src="/hero_dashboard.png" alt="Medical AI Dashboard" class="main-visual-img">
+            <div class="floating-card">
+                <div class="icon-check">✓</div>
+                <div>
+                    <strong>فحص فوري</strong>
+                    <span>تم التحليل بنجاح</span>
+                </div>
             </div>
-            <div class="stat-card">
-                <div class="stat-number">&lt;30s</div>
-                <div class="stat-label">وقت التحليل</div>
-            </div>
-            <div class="stat-card">
-                <div class="stat-number">AI</div>
-                <div class="stat-label">تقنية YOLOv11</div>
-            </div>
-        </div>
-
-        <div class="cta-buttons">
-            <button routerLink="/upload" class="btn-primary">
-                <span>ابدأ التحليل الآن</span>
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor">
-                    <path d="M5 12h14M12 5l7 7-7 7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-                </svg>
-            </button>
-            <button routerLink="/what-is-catheterization" class="btn-secondary">
-                <span>تعرف على القسطرة</span>
-            </button>
         </div>
     </div>
 </div>
 
-<div class="features-section">
-    <h2 class="section-title">لماذا AngioDetect؟</h2>
+<div class="services-container">
+    <div class="section-title-wrapper">
+        <h2 class="main-heading">خدمات Angio<span class="highlight">Lens</span> المتكاملة</h2>
+        <p class="sub-heading">نقدم لك منظومة طبية إلكترونية متكاملة لتبسيط عملية التشخيص.</p>
+    </div>
 
-    <div class="features-grid">
-        <div class="feature-card" routerLink="/ai-detection">
-            <div class="feature-icon">🤖</div>
-            <h3>ذكاء اصطناعي متقدم</h3>
-            <p>نستخدم تقنية YOLOv11 الحديثة للكشف الدقيق عن مناطق التضييق في الشرايين القلبية</p>
-            <div class="feature-arrow">→</div>
+    <div class="services-grid">
+        <!-- Card 1 -->
+        <div class="service-card" routerLink="/ai-detection">
+            <div class="service-img-container">
+                <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?q=80&w=800&auto=format&fit=crop" alt="AI Detection">
+            </div>
+            <div class="service-details">
+                <div class="service-icon">🔬</div>
+                <h3>التحليل بالذكاء الاصطناعي</h3>
+                <p>رفع وتحليل صور القسطرة باستخدام خوارزميات الذكاء الاصطناعي لتحديد أماكن التضييق بدقة.</p>
+            </div>
         </div>
 
-        <div class="feature-card" routerLink="/catheterization-types">
-            <div class="feature-icon">🫀</div>
-            <h3>أنواع القسطرة</h3>
-            <p>تعرف على الأنواع المختلفة للقسطرة القلبية ومتى يتم استخدام كل نوع</p>
-            <div class="feature-arrow">→</div>
+        <!-- Card 2 -->
+        <div class="service-card" routerLink="/catheterization-types">
+            <div class="service-img-container">
+                <img src="https://images.unsplash.com/photo-1628595351029-c2bf17511435?q=80&w=800&auto=format&fit=crop" alt="Heart Diagram">
+            </div>
+            <div class="service-details">
+                <div class="service-icon">🫀</div>
+                <h3>أنواع القسطرة</h3>
+                <p>مكتبة معلوماتية تشرح تفاصيل أنواع القسطرة القلبية لتوعية المريض والطبيب على حد سواء.</p>
+            </div>
         </div>
 
-        <div class="feature-card" routerLink="/treatment-methods">
-            <div class="feature-icon">💊</div>
-            <h3>طرق العلاج</h3>
-            <p>اكتشف الطرق الحديثة لعلاج تضييق الشرايين والدعامات القلبية</p>
-            <div class="feature-arrow">→</div>
+        <!-- Card 3 -->
+        <div class="service-card" routerLink="/results">
+            <div class="service-img-container">
+                <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?q=80&w=800&auto=format&fit=crop" alt="Medical Results">
+            </div>
+            <div class="service-details">
+                <div class="service-icon">📈</div>
+                <h3>تقارير ونتائج دقيقة</h3>
+                <p>احصل على تقرير مفصل بجميع مناطق التضييق ونسبتها مدعوم بالصور التحليلية.</p>
+            </div>
         </div>
+    </div>
 
-        <div class="feature-card" routerLink="/results">
-            <div class="feature-icon">📊</div>
-            <h3>نتائج فورية</h3>
-            <p>احصل على تحليل مفصل مع صور موضحة لمناطق التضييق في ثوانٍ معدودة</p>
-            <div class="feature-arrow">→</div>
+    <!-- New Enrichment Section: Why Choose Us -->
+    <div class="process-section modern-bg" style="background: white; margin-top: 100px; border-radius: 40px; border: 1px solid rgba(26,43,76,0.05);">
+        <div class="section-title-wrapper" style="margin-bottom: 40px; padding-top: 50px;">
+            <h2 class="main-heading">لماذا تختار AngioLens؟</h2>
         </div>
-
-        <div class="feature-card" routerLink="/history">
-            <div class="feature-icon">📁</div>
-            <h3>سجل التحاليل</h3>
-            <p>احفظ جميع تحاليلك السابقة وارجع إليها في أي وقت</p>
-            <div class="feature-arrow">→</div>
-        </div>
-
-        <div class="feature-card" routerLink="/about">
-            <div class="feature-icon">ℹ️</div>
-            <h3>عن المشروع</h3>
-            <p>تعرف على الفريق والتقنيات المستخدمة في تطوير هذا النظام</p>
-            <div class="feature-arrow">→</div>
+        <div class="services-grid" style="padding: 0 40px 60px;">
+            <div class="service-card" style="box-shadow: none; border: none; background: transparent;">
+                <div style="font-size: 2.5rem; margin-bottom: 15px;">🛡️</div>
+                <h3 style="color: var(--primary-navy);">دقة سريرية</h3>
+                <p>تم تدريب النموذج على آلاف الصور الطبية الحقيقية لضمان أعلى مستويات الأمان والدقة.</p>
+            </div>
+            <div class="service-card" style="box-shadow: none; border: none; background: transparent;">
+                <div style="font-size: 2.5rem; margin-bottom: 15px;">🚀</div>
+                <h3 style="color: var(--primary-navy);">تحليل استباقي</h3>
+                <p>تنبيه الأطباء لمناطق الخطورة قبل تفاقم الحالة، مما يساهم في إنقاذ الأرواح.</p>
+            </div>
+            <div class="service-card" style="box-shadow: none; border: none; background: transparent;">
+                <div style="font-size: 2.5rem; margin-bottom: 15px;">💻</div>
+                <h3 style="color: var(--primary-navy);">سهولة التكامل</h3>
+                <p>واجهة برمجية تسمح بالربط المستقبلي مع أنظمة المستشفيات (HIS) بسهولة تامة.</p>
+            </div>
         </div>
     </div>
 </div>
 
-<div class="how-it-works-section">
-    <h2 class="section-title">كيف يعمل النظام؟</h2>
-
-    <div class="steps-container">
-        <div class="step-card">
-            <div class="step-number">1</div>
-            <div class="step-icon">📤</div>
-            <h3>رفع الصورة</h3>
-            <p>قم برفع صورة الأشعة القلبية (Angiography)</p>
+<div class="process-section">
+    <div class="process-wrapper">
+        <div class="process-text">
+            <h2>كيف يعمل النظام؟</h2>
+            <p>٣ خطوات بسيطة للحصول على النتيجة</p>
         </div>
-
-        <div class="step-arrow">→</div>
-
-        <div class="step-card">
-            <div class="step-number">2</div>
-            <div class="step-icon">🔍</div>
-            <h3>التحليل الذكي</h3>
-            <p>يقوم الذكاء الاصطناعي بتحليل الصورة والكشف عن التضييق</p>
+        <div class="process-steps">
+            <div class="p-step">
+                <div class="p-icon">1</div>
+                <h4>رفع الصورة</h4>
+                <span>صيغة PNG، JPEG</span>
+            </div>
+            <div class="p-line"></div>
+            <div class="p-step active-step">
+                <div class="p-icon">2</div>
+                <h4>التحليل الذكي</h4>
+                <span>YOLOv Processing</span>
+            </div>
+            <div class="p-line"></div>
+            <div class="p-step">
+                <div class="p-icon">3</div>
+                <h4>النتيجة الفوريه</h4>
+                <span>استلام التقرير</span>
+            </div>
         </div>
-
-        <div class="step-arrow">→</div>
-
-        <div class="step-card">
-            <div class="step-number">3</div>
-            <div class="step-icon">✅</div>
-            <h3>النتائج</h3>
-            <p>احصل على تقرير مفصل مع نسبة الثقة ومواقع التضييق</p>
-        </div>
-    </div>
-</div>
-
-<div class="info-banner">
-    <div class="banner-content">
-        <h3>🎓 تعلم المزيد عن القسطرة القلبية</h3>
-        <p>اكتشف كل ما تحتاج معرفته عن القسطرة القلبية وأنواعها وطرق العلاج</p>
-        <button routerLink="/what-is-catheterization" class="btn-banner">ابدأ التعلم</button>
     </div>
 </div>

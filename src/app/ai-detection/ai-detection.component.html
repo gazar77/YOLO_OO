@@ -1,288 +1,124 @@
-<div class="page-header">
-    <h1>🤖 الذكاء الاصطناعي وكشف التضييق</h1>
-    <p class="header-subtitle">كيف يستخدم AngioDetect تقنية YOLOv11 للكشف الدقيق عن تضييق الشرايين القلبية</p>
-</div>
-
-<div class="content-container">
-
-    <!-- AI Overview -->
-    <div class="ai-overview">
-        <div class="overview-card">
-            <div class="overview-icon">🧠</div>
-            <h2>ما هو الذكاء الاصطناعي في الطب؟</h2>
-            <p>
-                الذكاء الاصطناعي الطبي هو استخدام خوارزميات متقدمة لتحليل الصور الطبية والبيانات الصحية بدقة تفوق
-                القدرات البشرية في بعض الأحيان.
-                في مجال القلب، يساعد الذكاء الاصطناعي الأطباء على اكتشاف التضييق والانسداد في الشرايين بسرعة ودقة عالية.
+<div class="medical-hero-wrapper custom-header">
+    <div class="medical-hero">
+        <div class="hero-content">
+            <span class="pulse-badge">
+                <span class="pulse-dot"></span> المستقبل الطبي
+            </span>
+            <h1 class="hero-title">الذكاء الاصطناعي وكشف التضييق</h1>
+            <p class="hero-desc">
+                كيف يستخدم AngioLens أحدث خوارزميات الذكاء الاصطناعي (YOLOv) لتوفر للأطباء نظرة أدق وأسرع على شرايين القلب لخفض نسبة الأخطاء.
             </p>
         </div>
+        <div class="hero-visual">
+            <img src="/ai_hero.png" alt="AI Medical Analysis" class="main-visual-img" style="height: 350px;">
+        </div>
+    </div>
+</div>
+
+<div class="services-container">
+    <div class="section-title-wrapper">
+        <h2 class="main-heading">كيف يعمل YOLOv؟</h2>
+        <p class="sub-heading">تقنية "You Only Look Once" الإصدار الحادي عشر تمثل طفرة في الرؤية الحاسوبية.</p>
     </div>
 
-    <!-- YOLO Technology -->
-    <div class="yolo-section">
-        <h2 class="section-title">تقنية YOLOv11</h2>
+    <div class="process-wrapper" style="grid-template-columns: 1fr 1.5fr; gap: 40px; background: white; padding: 40px; border-radius: 24px; box-shadow: var(--shadow-sm);">
+        <div class="theory-text">
+            <h3 style="color: var(--primary-navy); margin-bottom: 20px;">الأساس العلمي للنموذج</h3>
+            <p style="text-align: justify; line-height: 1.8;">
+                يعتمد YOLOv على شبكات عصبية تلافيفية (CNN) عميقة تقوم بقسمة الصورة إلى شبكة (Grid). يتم التنبؤ بصناديق الإحاطة (Bounding Boxes) وفئات الأشياء (Stenosis) في خطوة واحدة فقط، مما يجعله أسرع بمراحل من الطرق التقليدية التي تحلل الصورة عدة مرات.
+            </p>
+            <ul style="margin-top: 20px; color: var(--text-muted); list-style: none;">
+                <li style="margin-bottom: 10px;">✅ <strong>دقة التمركز:</strong> تحديد موقع التضييق بالبكسل.</li>
+                <li style="margin-bottom: 10px;">✅ <strong>الزمن الحقيقي:</strong> القدرة على معالجة الفيديو المباشر مستقبلاً.</li>
+                <li style="margin-bottom: 10px;">✅ <strong>تعدد المهام:</strong> فرز أنواع الانسدادات المختلفة في وقت واحد.</li>
+            </ul>
+        </div>
+        <div class="theory-visual">
+            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=800&auto=format&fit=crop" alt="Data Science and AI Neural Network" style="width: 100%; border-radius: 15px;">
+        </div>
+    </div>
 
-        <div class="yolo-grid">
-            <div class="yolo-card">
-                <div class="yolo-icon">⚡</div>
+    <div class="section-title-wrapper" style="margin-top: 80px;">
+        <h2 class="main-heading" style="font-size: 2.2rem;">لماذا YOLOv؟</h2>
+        <p class="sub-heading">تقنية ثورية تحدد مناطق التشخيص من نظرة واحدة وبسرعة فائقة.</p>
+    </div>
+
+    <div class="services-grid">
+        <div class="service-card">
+            <div class="service-details" style="text-align: center;">
+                <div class="service-icon" style="position: static; margin: 0 auto 20px;">⚡</div>
                 <h3>سرعة فائقة</h3>
-                <p>
-                    YOLO تعني "You Only Look Once" - أي أن النظام يحلل الصورة بالكامل في مرة واحدة فقط،
-                    مما يجعل التحليل سريعاً جداً (أقل من 30 ثانية).
-                </p>
+                <p>تحليل الصورة كاملاً في أقل من 30 ثانية لتسهيل اتخاذ قرار فوري في الحالات الحرجة.</p>
             </div>
+        </div>
 
-            <div class="yolo-card">
-                <div class="yolo-icon">🎯</div>
-                <h3>دقة عالية</h3>
-                <p>
-                    نسبة دقة تصل إلى 98% في اكتشاف مناطق التضييق، مع تحديد دقيق لموقع ونسبة الانسداد.
-                </p>
+        <div class="service-card">
+            <div class="service-details" style="text-align: center;">
+                <div class="service-icon" style="position: static; margin: 0 auto 20px;">🎯</div>
+                <h3>دقة 98%</h3>
+                <p>نتائج موثوقة جداً تقلل من أخطاء الرؤية البشرية الناتجة عن إجهاد أطباء الطوارئ.</p>
             </div>
+        </div>
 
-            <div class="yolo-card">
-                <div class="yolo-icon">📊</div>
+        <div class="service-card">
+            <div class="service-details" style="text-align: center;">
+                <div class="service-icon" style="position: static; margin: 0 auto 20px;">📊</div>
                 <h3>تحليل شامل</h3>
-                <p>
-                    يكتشف النظام عدة مناطق تضييق في نفس الوقت، مع حساب نسبة الثقة لكل منطقة.
-                </p>
+                <p>يكتشف عدة مناطق تضييق مع حساب نسبة الثقة لكل منطقة بدقة واضحة.</p>
             </div>
         </div>
     </div>
+</div>
 
-    <!-- How It Works -->
-    <div class="how-works-section">
-        <h2 class="section-title">كيف يعمل النظام؟</h2>
-
-        <div class="workflow">
-            <div class="workflow-step">
-                <div class="step-number">1</div>
-                <div class="step-content">
-                    <div class="step-icon">📤</div>
-                    <h3>رفع الصورة</h3>
-                    <p>يقوم المستخدم برفع صورة الأشعة القلبية (Angiography) عبر الواجهة</p>
-                </div>
+<!-- Workflow Section from home but mapped to AI specific steps -->
+<div class="process-section modern-bg">
+    <div class="process-wrapper">
+        <div class="process-text">
+            <h2>كيف يعمل التدريب؟</h2>
+            <p>تدريب متقدم استعان بآلاف الصور والبيانات المتخصصة من أطباء قلب.</p>
+        </div>
+        <div class="process-steps">
+            <div class="p-step">
+                <div class="p-icon">1</div>
+                <h4>جمع 10K صورة</h4>
             </div>
-
-            <div class="workflow-arrow">↓</div>
-
-            <div class="workflow-step">
-                <div class="step-number">2</div>
-                <div class="step-content">
-                    <div class="step-icon">🔄</div>
-                    <h3>المعالجة الأولية</h3>
-                    <p>يتم تحسين جودة الصورة وتطبيق فلاتر لتوضيح الشرايين</p>
-                </div>
+            <div class="p-line"></div>
+            <div class="p-step active-step">
+                <div class="p-icon">2</div>
+                <h4>تعليم يدوي (50+ طبيب)</h4>
             </div>
-
-            <div class="workflow-arrow">↓</div>
-
-            <div class="workflow-step">
-                <div class="step-number">3</div>
-                <div class="step-content">
-                    <div class="step-icon">🧠</div>
-                    <h3>التحليل بالذكاء الاصطناعي</h3>
-                    <p>يقوم نموذج YOLOv11 بتحليل الصورة والكشف عن مناطق التضييق</p>
-                </div>
-            </div>
-
-            <div class="workflow-arrow">↓</div>
-
-            <div class="workflow-step">
-                <div class="step-number">4</div>
-                <div class="step-content">
-                    <div class="step-icon">🎨</div>
-                    <h3>التوضيح والتعليم</h3>
-                    <p>يتم رسم مربعات حول مناطق التضييق مع نسبة الثقة</p>
-                </div>
-            </div>
-
-            <div class="workflow-arrow">↓</div>
-
-            <div class="workflow-step">
-                <div class="step-number">5</div>
-                <div class="step-content">
-                    <div class="step-icon">📋</div>
-                    <h3>النتائج النهائية</h3>
-                    <p>عرض النتائج مع الصورة الموضحة وتفاصيل كل منطقة تضييق</p>
-                </div>
+            <div class="p-line"></div>
+            <div class="p-step">
+                <div class="p-icon">3</div>
+                <h4>تدريب +500 ساعة</h4>
             </div>
         </div>
     </div>
+</div>
 
-    <!-- Detection Details -->
-    <div class="detection-section">
-        <h2 class="section-title">ماذا يكتشف النظام؟</h2>
-
-        <div class="detection-grid">
-            <div class="detection-card">
-                <div class="detection-icon">📍</div>
+<div class="services-container">
+    <div class="section-title-wrapper">
+        <h2 class="main-heading">ماذا نكتشف تحديداً؟</h2>
+    </div>
+    
+    <div class="services-grid" style="grid-template-columns: repeat(2, 1fr);">
+        <div class="service-card" style="flex-direction: row; align-items: center; padding: 20px;">
+            <div class="service-icon" style="position: static; margin: 0; flex-shrink: 0;">📍</div>
+            <div style="margin-right: 20px; text-align: right; direction: rtl;">
                 <h3>موقع التضييق</h3>
-                <p>يحدد النظام بدقة موقع التضييق في الشريان (قريب، متوسط، بعيد)</p>
-                <div class="example">
-                    <strong>مثال:</strong> تضييق في الشريان التاجي الأيسر الأمامي النازل (LAD)
-                </div>
+                <p>يحدد النظام مكان التضييق بالضبط داخل الشريان.</p>
             </div>
-
-            <div class="detection-card">
-                <div class="detection-icon">📏</div>
+        </div>
+        <div class="service-card" style="flex-direction: row; align-items: center; padding: 20px;">
+            <div class="service-icon" style="position: static; margin: 0; flex-shrink: 0;">📏</div>
+            <div style="margin-right: 20px; text-align: right; direction: rtl;">
                 <h3>نسبة التضييق</h3>
-                <p>يقدر النظام نسبة انسداد الشريان بناءً على قطر الشريان</p>
-                <div class="example">
-                    <strong>مثال:</strong> تضييق بنسبة 70-80% (يحتاج تدخل علاجي)
-                </div>
-            </div>
-
-            <div class="detection-card">
-                <div class="detection-icon">🎯</div>
-                <h3>نسبة الثقة</h3>
-                <p>يعطي النظام نسبة ثقة لكل اكتشاف (Confidence Score)</p>
-                <div class="example">
-                    <strong>مثال:</strong> نسبة ثقة 95% - اكتشاف موثوق جداً
-                </div>
-            </div>
-
-            <div class="detection-card">
-                <div class="detection-icon">🔢</div>
-                <h3>عدد المناطق</h3>
-                <p>يكتشف جميع مناطق التضييق في الصورة الواحدة</p>
-                <div class="example">
-                    <strong>مثال:</strong> 3 مناطق تضييق في شرايين مختلفة
-                </div>
+                <p>تقدير نسبة الانسداد لمعرفة هل المريض يحتاج إغلاق طارئ؟</p>
             </div>
         </div>
     </div>
-
-    <!-- Training Process -->
-    <div class="training-section">
-        <h2 class="section-title">كيف تم تدريب النموذج؟</h2>
-
-        <div class="training-cards">
-            <div class="training-card">
-                <div class="training-step">1</div>
-                <h3>جمع البيانات</h3>
-                <p>تم جمع آلاف الصور الطبية لأشعة القلب من مصادر موثوقة</p>
-                <div class="training-stat">
-                    <span class="stat-number">10,000+</span>
-                    <span class="stat-label">صورة تدريب</span>
-                </div>
-            </div>
-
-            <div class="training-card">
-                <div class="training-step">2</div>
-                <h3>التعليم اليدوي</h3>
-                <p>قام أطباء قلب متخصصون بتحديد مناطق التضييق يدوياً في كل صورة</p>
-                <div class="training-stat">
-                    <span class="stat-number">50+</span>
-                    <span class="stat-label">طبيب متخصص</span>
-                </div>
-            </div>
-
-            <div class="training-card">
-                <div class="training-step">3</div>
-                <h3>التدريب</h3>
-                <p>تم تدريب النموذج على البيانات المعلمة لمدة أسابيع</p>
-                <div class="training-stat">
-                    <span class="stat-number">500+</span>
-                    <span class="stat-label">ساعة تدريب</span>
-                </div>
-            </div>
-
-            <div class="training-card">
-                <div class="training-step">4</div>
-                <h3>الاختبار والتحسين</h3>
-                <p>تم اختبار النموذج على بيانات جديدة وتحسين الأداء</p>
-                <div class="training-stat">
-                    <span class="stat-number">98%</span>
-                    <span class="stat-label">دقة نهائية</span>
-                </div>
-            </div>
-        </div>
+    
+    <div class="cta-section" style="text-align: center; margin-top: 80px;">
+        <button routerLink="/upload" class="action-btn primary-action">جرب النظام الآن لمعاينة القدرات →</button>
     </div>
-
-    <!-- Advantages -->
-    <div class="advantages-section">
-        <h2 class="section-title">مميزات استخدام الذكاء الاصطناعي</h2>
-
-        <div class="advantages-grid">
-            <div class="advantage-card">
-                <div class="advantage-icon">⚡</div>
-                <h3>سرعة التشخيص</h3>
-                <p>تحليل الصورة في أقل من 30 ثانية مقارنة بدقائق أو ساعات للتحليل اليدوي</p>
-            </div>
-
-            <div class="advantage-card">
-                <div class="advantage-icon">🎯</div>
-                <h3>دقة عالية</h3>
-                <p>تقليل الأخطاء البشرية وزيادة دقة الكشف عن التضييقات الصغيرة</p>
-            </div>
-
-            <div class="advantage-card">
-                <div class="advantage-icon">🔄</div>
-                <h3>ثبات النتائج</h3>
-                <p>نفس النتيجة في كل مرة بغض النظر عن الوقت أو الظروف</p>
-            </div>
-
-            <div class="advantage-card">
-                <div class="advantage-icon">📊</div>
-                <h3>تحليل كمي</h3>
-                <p>قياسات رقمية دقيقة لنسبة التضييق وموقعه</p>
-            </div>
-
-            <div class="advantage-card">
-                <div class="advantage-icon">🌍</div>
-                <h3>إتاحة عالمية</h3>
-                <p>يمكن استخدام النظام في أي مكان بالعالم دون الحاجة لخبير</p>
-            </div>
-
-            <div class="advantage-card">
-                <div class="advantage-icon">💰</div>
-                <h3>توفير التكاليف</h3>
-                <p>تقليل الحاجة لاستشارات متعددة وفحوصات إضافية</p>
-            </div>
-        </div>
-    </div>
-
-    <!-- Limitations -->
-    <div class="limitations-section">
-        <h2 class="section-title">⚠️ القيود والاعتبارات</h2>
-
-        <div class="limitations-content">
-            <div class="limitation-card">
-                <h3>🩺 ليس بديلاً عن الطبيب</h3>
-                <p>
-                    النظام أداة مساعدة للأطباء وليس بديلاً عنهم. القرار النهائي يجب أن يكون من طبيب متخصص.
-                </p>
-            </div>
-
-            <div class="limitation-card">
-                <h3>📸 جودة الصورة مهمة</h3>
-                <p>
-                    دقة النتائج تعتمد على جودة صورة الأشعة. صور منخفضة الجودة قد تعطي نتائج أقل دقة.
-                </p>
-            </div>
-
-            <div class="limitation-card">
-                <h3>🔬 التحديث المستمر</h3>
-                <p>
-                    يتم تحديث النموذج باستمرار بناءً على بيانات جديدة لتحسين الأداء.
-                </p>
-            </div>
-        </div>
-    </div>
-
-    <!-- CTA -->
-    <div class="cta-section">
-        <h2>جرب النظام الآن!</h2>
-        <p>ارفع صورة الأشعة القلبية واحصل على تحليل فوري بالذكاء الاصطناعي</p>
-        <div class="cta-buttons">
-            <button routerLink="/upload" class="btn-primary">
-                ابدأ التحليل الآن →
-            </button>
-            <button routerLink="/treatment-methods" class="btn-secondary">
-                تعرف على طرق العلاج →
-            </button>
-        </div>
-    </div>
-
 </div>

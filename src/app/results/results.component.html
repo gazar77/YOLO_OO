@@ -1,28 +1,62 @@
-<div class="container">
-  <h2>نتيجة التحليل</h2>
-
-  <!-- Loader -->
-  <div *ngIf="loading" class="loader"></div>
-
-  <!-- Card -->
-  <div *ngIf="!loading && result" class="card">
-    <h3>{{ result.date ? (result.date | date:'short') : 'النتيجة الأخيرة' }}</h3>
-
-    <!-- الصورة -->
-    <img *ngIf="resultImage" [src]="resultImage" alt="Annotated Image" />
-
-    <!-- قائمة الديتكشن -->
-    <div class="detections" *ngIf="result.detections?.length > 0">
-      <h4>Detections:</h4>
-      <ul>
-       <li *ngFor="let det of result.detections">
-  {{ det.name }} - {{ det.confidence | percent:'1.2-2' }}
-</li>
-      </ul>
+<div class="medical-hero-wrapper custom-header">
+    <div class="medical-hero">
+        <div class="hero-content" style="text-align: center;">
+            <span class="pulse-badge" style="margin: 0 auto 20px;">
+                <span class="pulse-dot"></span> تقرير الفحص
+            </span>
+            <h1 class="hero-title" style="font-size: 3rem;">النتائج التقيمية للصورة</h1>
+        </div>
     </div>
-  </div>
+</div>
 
-  <div *ngIf="!loading && (!result || result.detections?.length === 0)">
-    <p>لا توجد نتائج حالياً</p>
-  </div>
+<div class="services-container" style="max-width: 1100px;">
+    
+    <!-- Loader -->
+    <div class="processing-state" *ngIf="loading">
+        <div class="loader-ring"></div>
+        <h3>يتم البحث عن أدق التشوهات...</h3>
+    </div>
+
+    <!-- Empty State -->
+    <div class="upload-zone-wrapper text-center" *ngIf="!loading && (!result || result.detections?.length === 0)">
+        <div class="upload-icon">✅</div>
+        <h3 style="color: var(--primary-navy);">الشرايين تبدو في حالة جيدة!</h3>
+        <p class="muted-text">لم يكتشف النظام أي عوائق أو مناطق تضييق تتجاوز معدل الخطورة الطبيعي.</p>
+        <button routerLink="/upload" class="action-btn primary-action mt-3">تشخيص صورة جديدة</button>
+    </div>
+
+    <!-- Active Result State -->
+    <div class="results-dashboard" *ngIf="!loading && result && result.detections?.length > 0">
+        
+        <div class="result-image-panel">
+            <h3 class="panel-title">الصورة المحللة {{ result.date ? ('- ' + (result.date | date:'short')) : '' }}</h3>
+            <img *ngIf="resultImage" [src]="resultImage" alt="AI Annotated Image" class="annotated-img" />
+        </div>
+
+        <div class="result-data-panel">
+            <h3 class="panel-title">المناطق المكتشفة</h3>
+            <p class="muted-text">حدد النموذج {{result.detections.length}} مناطق تضييق تحتاج للمراجعة الطبية.</p>
+
+            <div class="detections-list">
+                <div class="detection-item" *ngFor="let det of result.detections; let i = index">
+                    <div class="det-header">
+                        <strong>{{ det.name }} #{{i+1}}</strong>
+                        <span class="confidence-badge">{{ det.confidence | percent:'1.2-2' }}</span>
+                    </div>
+                    <div class="confidence-track">
+                        <div class="confidence-fill" [style.width]="(det.confidence * 100) + '%'"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- New Helper Note -->
+            <div class="info-note" style="margin-top: 30px; background: rgba(26,43,76,0.03); padding: 15px; border-radius: 10px; font-size: 0.85rem; border-right: 4px solid var(--primary-navy);">
+                💡 <strong>ملاحظة تقنية:</strong> نسبة الثقة تعبر عن مدى تأكد نظام الذكاء الاصطناعي من وجود التضييق في هذه المنطقة بناءً على البيانات التي تدرب عليها.
+            </div>
+
+            <button routerLink="/treatment-methods" class="action-btn primary-action mt-4" style="width: 100%; justify-content: center;">الاطلاع على الطرق العلاجية الموصى بها</button>
+        </div>
+
+    </div>
+
 </div>

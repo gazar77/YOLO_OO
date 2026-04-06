@@ -1,20 +1,46 @@
-<div class="container">
-  <h2>CardioScan - Stenosis Detection</h2>
+<div class="medical-hero-wrapper custom-header">
+    <div class="medical-hero">
+        <div class="hero-content">
+            <span class="pulse-badge">
+                <span class="pulse-dot"></span> التحليل المباشر
+            </span>
+            <h1 class="hero-title">CardioScan Analysis</h1>
+            <p class="hero-desc">
+                أدخل صورة الأشعة القلبية ليقوم نموذج YOLOv الذكي لدينا بتحليلها وإصدار التشخيص التمهيدي بأسرع وقت.
+            </p>
+        </div>
+        <div class="hero-visual">
+            <img src="/hero_dashboard.png" alt="Medical Analysis" class="main-visual-img" style="height: 350px;">
+        </div>
+    </div>
+</div>
 
-  <label class="upload-box">
-    <span>اضغط لرفع صورة الأشعة</span>
-    <input type="file" (change)="onFileSelected($event)" hidden accept="image/*">
-  </label>
+<div class="services-container">
+    <div class="upload-zone-wrapper">
+        <label class="upload-box" *ngIf="!previewImage && !loading">
+            <div class="upload-icon">📤</div>
+            <h3>اسحب وأفلت أو اضغط لرفع صورة الأشعة</h3>
+            <span class="muted-text">يقبل صور PNG, JPEG بجودة عالية</span>
+            <input type="file" (change)="onFileSelected($event)" hidden accept="image/*">
+        </label>
 
-  <div *ngIf="previewImage" class="preview-container">
-    <img [src]="previewImage" class="preview-img" />
-    <button (click)="sendImage()" [disabled]="loading" class="analyze-btn">
-      {{ loading ? 'جاري التحليل...' : 'بدء التحليل الذكي' }}
-    </button>
-  </div>
+        <div *ngIf="previewImage" class="preview-interface">
+            <div class="image-showcase">
+                <img [src]="previewImage" class="preview-img" alt="Selected Angio Image" />
+            </div>
+            
+            <div class="analysis-actions">
+                <h3 style="color: var(--primary-navy); margin-bottom: 20px;">الصورة جاهزة للتحليل</h3>
+                <button (click)="sendImage()" [disabled]="loading" class="action-btn primary-action" style="width: 100%; justify-content: center;">
+                    {{ loading ? 'جاري التحليل المعقد...' : 'بدء التحليل الذكي عبر YOLOv' }}
+                </button>
+            </div>
+        </div>
 
-  <div class="loader-container" *ngIf="loading">
-    <div class="loader"></div>
-    <p>يتم الآن معالجة الصورة باستخدام YOLOv11...</p>
-  </div>
+        <div class="processing-state" *ngIf="loading">
+            <div class="loader-ring"></div>
+            <h3>يتم الآن معالجة الصورة</h3>
+            <p>خوارزميات AngioLens تقوم بالبحث عن أصغر التضييقات...</p>
+        </div>
+    </div>
 </div>
