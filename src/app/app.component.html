@@ -10,15 +10,20 @@
   </button>
 
   <div class="links" [class.active]="isMenuOpen">
-    <a routerLink="/home" (click)="closeMenu()">الرئيسية</a>
-    <a routerLink="/what-is-catheterization" (click)="closeMenu()">ما هي القسطرة؟</a>
-    <a routerLink="/catheterization-types" (click)="closeMenu()">الأنواع</a>
-    <a routerLink="/ai-detection" (click)="closeMenu()">الذكاء الاصطناعي</a>
-    <a routerLink="/treatment-methods" (click)="closeMenu()">العلاج</a>
-    <a routerLink="/upload" (click)="closeMenu()">التحليل</a>
-    <a routerLink="/results" (click)="closeMenu()">النتائج</a>
-    <a routerLink="/history" (click)="closeMenu()">السجل</a>
-    <a routerLink="/about" (click)="closeMenu()">عن المشروع</a>
+    <a routerLink="/home" (click)="closeMenu()">{{ 'NAV.HOME' | translate }}</a>
+    <a routerLink="/what-is-catheterization" (click)="closeMenu()">{{ 'NAV.WHAT_IS_CATH' | translate }}</a>
+    <a routerLink="/catheterization-types" (click)="closeMenu()">{{ 'NAV.TYPES' | translate }}</a>
+    <a routerLink="/ai-detection" (click)="closeMenu()">{{ 'NAV.AI_DETECTION' | translate }}</a>
+    <a routerLink="/treatment-methods" (click)="closeMenu()">{{ 'NAV.TREATMENT' | translate }}</a>
+    <a routerLink="/upload" (click)="closeMenu()">{{ 'NAV.ANALYSIS' | translate }}</a>
+    <a routerLink="/results" (click)="closeMenu()">{{ 'NAV.RESULTS' | translate }}</a>
+    <a routerLink="/history" (click)="closeMenu()">{{ 'NAV.HISTORY' | translate }}</a>
+    <a routerLink="/about" (click)="closeMenu()">{{ 'NAV.ABOUT' | translate }}</a>
+    
+    <button class="lang-switch-btn" (click)="translationService.toggleLanguage(); closeMenu()">
+      <span *ngIf="translationService.getCurrentLanguage() === 'en'">عربي 🇪🇬</span>
+      <span *ngIf="translationService.getCurrentLanguage() === 'ar'">English 🇬🇧</span>
+    </button>
   </div>
 </nav>
 <router-outlet></router-outlet>

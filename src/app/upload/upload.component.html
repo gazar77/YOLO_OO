@@ -2,12 +2,10 @@
     <div class="medical-hero">
         <div class="hero-content">
             <span class="pulse-badge">
-                <span class="pulse-dot"></span> التحليل المباشر
+                <span class="pulse-dot"></span> {{ 'UPLOAD.BADGE' | translate }}
             </span>
-            <h1 class="hero-title">CardioScan Analysis</h1>
-            <p class="hero-desc">
-                أدخل صورة الأشعة القلبية ليقوم نموذج YOLOv الذكي لدينا بتحليلها وإصدار التشخيص التمهيدي بأسرع وقت.
-            </p>
+            <h1 class="hero-title">{{ 'UPLOAD.TITLE' | translate }}</h1>
+            <p class="hero-desc">{{ 'UPLOAD.DESC' | translate }}</p>
         </div>
         <div class="hero-visual">
             <img src="/hero_dashboard.png" alt="Medical Analysis" class="main-visual-img" style="height: 350px;">
@@ -19,8 +17,8 @@
     <div class="upload-zone-wrapper">
         <label class="upload-box" *ngIf="!previewImage && !loading">
             <div class="upload-icon">📤</div>
-            <h3>اسحب وأفلت أو اضغط لرفع صورة الأشعة</h3>
-            <span class="muted-text">يقبل صور PNG, JPEG بجودة عالية</span>
+            <h3>{{ 'UPLOAD.BOX_TITLE' | translate }}</h3>
+            <span class="muted-text">{{ 'UPLOAD.BOX_SUB' | translate }}</span>
             <input type="file" (change)="onFileSelected($event)" hidden accept="image/*">
         </label>
 
@@ -30,17 +28,17 @@
             </div>
             
             <div class="analysis-actions">
-                <h3 style="color: var(--primary-navy); margin-bottom: 20px;">الصورة جاهزة للتحليل</h3>
+                <h3 style="color: var(--primary-navy); margin-bottom: 20px;">{{ 'UPLOAD.READY_TITLE' | translate }}</h3>
                 <button (click)="sendImage()" [disabled]="loading" class="action-btn primary-action" style="width: 100%; justify-content: center;">
-                    {{ loading ? 'جاري التحليل المعقد...' : 'بدء التحليل الذكي عبر YOLOv' }}
+                    {{ loading ? ('UPLOAD.BTN_LOADING' | translate) : ('UPLOAD.BTN_START' | translate) }}
                 </button>
             </div>
         </div>
 
         <div class="processing-state" *ngIf="loading">
             <div class="loader-ring"></div>
-            <h3>يتم الآن معالجة الصورة</h3>
-            <p>خوارزميات AngioLens تقوم بالبحث عن أصغر التضييقات...</p>
+            <h3>{{ 'UPLOAD.PROC_TITLE' | translate }}</h3>
+            <p>{{ 'UPLOAD.PROC_DESC' | translate }}</p>
         </div>
     </div>
 </div>

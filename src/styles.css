@@ -50,7 +50,6 @@ body {
   scroll-behavior: smooth;
   overflow-x: hidden;
   position: relative;
-  direction: rtl; /* Usually apps on this domain with Arabic text are RTL */
 }
 
 /* Subtle background accent */
@@ -93,7 +92,6 @@ body::after {
   position: sticky;
   top: 0;
   z-index: 1000;
-  direction: rtl; /* Use RTL native alignment */
 }
 
 .logo {
@@ -121,7 +119,6 @@ body::after {
 .links {
   display: flex;
   gap: 15px;
-  direction: rtl; /* Links in arabic */
 }
 
 .links a {
@@ -243,8 +240,8 @@ h2::after {
   content: '';
   position: absolute;
   bottom: -10px;
-  left: 0;
-  right: 0;
+  inset-inline-start: 0;
+  inset-inline-end: 0;
   height: 4px;
   background: var(--primary-red);
   border-radius: 2px;
@@ -414,7 +411,6 @@ img:hover {
 }
 
 .hero-content {
-    direction: rtl;
     padding: 60px; /* Increased from default */
     z-index: 2;
 }
@@ -900,6 +896,28 @@ img:hover {
     .hero-title {
         font-size: 2.8rem;
     }
+
+    /* Lang Switch Button */
+    .lang-switch-btn {
+        background: transparent;
+        border: 2px solid var(--primary-red);
+        color: var(--primary-navy);
+        padding: 8px 16px;
+        border-radius: 8px;
+        font-weight: 700;
+        font-family: inherit;
+        cursor: pointer;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        transition: all 0.3s ease;
+    }
+
+    .lang-switch-btn:hover {
+        background: rgba(217, 42, 54, 0.1);
+        transform: translateY(-2px);
+    }
+
     .medical-hero-wrapper, .process-section {
         padding: 40px 20px;
     }

@@ -2,11 +2,11 @@
     <div class="medical-hero">
         <div class="hero-content">
             <span class="pulse-badge">
-                <span class="pulse-dot"></span> عن مشروعنا
+                <span class="pulse-dot"></span> {{ 'ABOUT.BADGE' | translate }}
             </span>
-            <h1 class="hero-title">AngioLens</h1>
+            <h1 class="hero-title">{{ 'ABOUT.TITLE' | translate }}</h1>
             <p class="hero-desc">
-                ابتكار تقني في المجال الطبي تم تصميمه كجزء من مشروع تخرج جامعي متميز لتحسين جودة التشخيص القلبي.
+                {{ 'ABOUT.DESC' | translate }}
             </p>
         </div>
         <div class="hero-visual">
@@ -17,40 +17,40 @@
 
 <div class="services-container">
     <div class="section-title-wrapper">
-        <h2 class="main-heading">الهدف من المشروع</h2>
-        <p class="sub-heading">تطوير أداة مساعدة للطبيب لتقليل نسبة الخطأ البشري وتسريع اتخاذ القرار في الطوارئ عبر تحليل الـ YOLOv المتقدم.</p>
+        <h2 class="main-heading">{{ 'ABOUT.GOAL_TITLE' | translate }}</h2>
+        <p class="sub-heading">{{ 'ABOUT.GOAL_SUB' | translate }}</p>
     </div>
 
     <!-- Features -->
     <div class="services-grid">
         <div class="service-card" style="padding: 30px;">
             <div class="service-icon" style="position: static; margin-bottom: 20px;">🔍</div>
-            <h3 style="color: var(--primary-navy);">كشف دقيق 98%</h3>
-            <p class="muted-text">اعتماداً على آلاف الصور المتنوعة لشرايين القلب المعلمة يدوياً بواسطة متخصصين.</p>
+            <h3 style="color: var(--primary-navy);">{{ 'ABOUT.FEAT1_TITLE' | translate }}</h3>
+            <p class="muted-text">{{ 'ABOUT.FEAT1_DESC' | translate }}</p>
         </div>
         <div class="service-card" style="padding: 30px;">
             <div class="service-icon" style="position: static; margin-bottom: 20px;">⚡</div>
-            <h3 style="color: var(--primary-navy);">سرعة 30 ثانية</h3>
-            <p class="muted-text">قدرة فائقة على تقديم التقارير بمجرد رفع الصورة لتدارك الحالات الحرجة.</p>
+            <h3 style="color: var(--primary-navy);">{{ 'ABOUT.FEAT2_TITLE' | translate }}</h3>
+            <p class="muted-text">{{ 'ABOUT.FEAT2_DESC' | translate }}</p>
         </div>
         <div class="service-card" style="padding: 30px;">
             <div class="service-icon" style="position: static; margin-bottom: 20px;">🌐</div>
-            <h3 style="color: var(--primary-navy);">تقنيات حديثة</h3>
-            <p class="muted-text">مبني باستخدام Angular للواجهة و Python Deep Learning للخلفية (Backend).</p>
+            <h3 style="color: var(--primary-navy);">{{ 'ABOUT.FEAT3_TITLE' | translate }}</h3>
+            <p class="muted-text">{{ 'ABOUT.FEAT3_DESC' | translate }}</p>
         </div>
     </div>
 
     <!-- Future Roadmap -->
     <div class="tech-section" style="margin-top: 60px;">
-        <h2 class="main-heading" style="font-size: 2.2rem; text-align: center; margin-bottom: 40px;">الرؤية المستقبلية</h2>
+        <h2 class="main-heading" style="font-size: 2.2rem; text-align: center; margin-bottom: 40px;">{{ 'ABOUT.VISION_TITLE' | translate }}</h2>
         <div class="features-grid">
             <div class="service-card" style="padding: 25px; background: rgba(26,43,76,0.02);">
-                <h4 style="color: var(--primary-red);">تكامل الـ 3D</h4>
-                <p style="font-size: 0.95rem;">تحويل صور القسطرة ثنائية الأبعاد إلى مجسمات ثلاثية الأبعاد لمحاكاة تدفق الدم.</p>
+                <h4 style="color: var(--primary-red);">{{ 'ABOUT.V_3D_TITLE' | translate }}</h4>
+                <p style="font-size: 0.95rem;">{{ 'ABOUT.V_3D_DESC' | translate }}</p>
             </div>
             <div class="service-card" style="padding: 25px; background: rgba(26,43,76,0.02);">
-                <h4 style="color: var(--primary-red);">تطبيق الهواتف</h4>
-                <p style="font-size: 0.95rem;">إطلاق نسخة خاصة للأطباء تتيح لهم استلام التنبيهات والتقارير فوراً على الجوال.</p>
+                <h4 style="color: var(--primary-red);">{{ 'ABOUT.V_APP_TITLE' | translate }}</h4>
+                <p style="font-size: 0.95rem;">{{ 'ABOUT.V_APP_DESC' | translate }}</p>
             </div>
         </div>
     </div>
@@ -59,17 +59,17 @@
     <div class="process-section modern-bg" style="margin-top: 80px; border-radius: 30px;">
         <div class="process-wrapper" style="grid-template-columns: 1fr;">
             <div class="process-text text-center">
-                <h2 style="text-align: center; font-size: 2.8rem; margin-bottom: 40px;">الفريق والإشراف العلمي</h2>
+                <h2 style="text-align: center; font-size: 2.8rem; margin-bottom: 40px;">{{ 'ABOUT.TEAM_TITLE' | translate }}</h2>
             </div>
             
             <div class="services-grid" style="grid-template-columns: 1fr; max-width: 500px; margin: 0 auto;">
                 <div class="service-card text-center" style="background: white;">
                     <div class="service-details">
                         <div style="font-size: 4rem; margin-bottom: 10px;">👩‍🏫</div>
-                        <h3 style="color: var(--primary-navy); font-size: 1.8rem; margin: 0;">Dr. Shaima</h3>
+                        <h3 style="color: var(--primary-navy); font-size: 1.8rem; margin: 0;">{{ 'ABOUT.DR_NAME' | translate }}</h3>
                         <p style="color: var(--text-muted); font-size: 1.1rem; border-top: 1px solid rgba(26,43,76,0.1); padding-top: 15px; margin-top: 15px;">
-                            أستاذ مساعد - كلية الحاسبات والمعلومات<br>
-                            مشرفة المشروع وموجهة البحث
+                            {{ 'ABOUT.DR_TITLE' | translate }}<br>
+                            {{ 'ABOUT.DR_ROLE' | translate }}
                         </p>
                     </div>
                 </div>

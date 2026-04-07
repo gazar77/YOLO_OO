@@ -2,11 +2,11 @@
     <div class="medical-hero">
         <div class="hero-content">
             <span class="pulse-badge">
-                <span class="pulse-dot"></span> المعرفة الطبية المتقدمة
+                <span class="pulse-dot"></span> {{ 'CATHTYPES.BADGE' | translate }}
             </span>
-            <h1 class="hero-title">أنواع القسطرة</h1>
+            <h1 class="hero-title">{{ 'CATHTYPES.TITLE' | translate }}</h1>
             <p class="hero-desc">
-                تعرف بالتفصيل على أنواع القسطرة القلبية سواء كانت لأغراض تشخيصية للتعرف على المرض أو لأغراض علاجية لفتح الشرايين وزرع الدعامات.
+                {{ 'CATHTYPES.DESC' | translate }}
             </p>
         </div>
         <div class="hero-visual">
@@ -18,34 +18,34 @@
 <div class="services-container">
     <!-- Procedure Approaches -->
     <div class="tech-section" style="margin-top: 60px;">
-        <h2 class="main-heading" style="font-size: 2.2rem; text-align: center; margin-bottom: 40px;">مداخل القسطرة الحديثة</h2>
+        <h2 class="main-heading" style="font-size: 2.2rem; text-align: center; margin-bottom: 40px;">{{ 'CATHTYPES.ENTRANCE_TITLE' | translate }}</h2>
         <div class="services-grid">
             <div class="service-card" style="padding: 25px; background: white;">
-                <h4 style="color: var(--primary-navy);">القسطرة من اليد (Radial)</h4>
-                <p style="font-size: 0.95rem;">تعتبر الأكثر أماناً وأقل عرضة للنزيف، وتسمح للمريض بالحركة فور انتهاء العملية.</p>
+                <h4 style="color: var(--primary-navy);">{{ 'CATHTYPES.RADIAL_TITLE' | translate }}</h4>
+                <p style="font-size: 0.95rem;">{{ 'CATHTYPES.RADIAL_DESC' | translate }}</p>
             </div>
             <div class="service-card" style="padding: 25px; background: white;">
-                <h4 style="color: var(--primary-navy);">القسطرة من الفخذ (Femoral)</h4>
-                <p style="font-size: 0.95rem;">الطريقة التقليدية، تستخدم في الحالات المعقدة التي تتطلب أدوات ذات أحجام أكبر.</p>
+                <h4 style="color: var(--primary-navy);">{{ 'CATHTYPES.FEMORAL_TITLE' | translate }}</h4>
+                <p style="font-size: 0.95rem;">{{ 'CATHTYPES.FEMORAL_DESC' | translate }}</p>
             </div>
         </div>
     </div>
 
     <div class="section-title-wrapper">
-        <h2 class="main-heading">القسطرة التشخيصية مقابل العلاجية</h2>
+        <h2 class="main-heading">{{ 'CATHTYPES.VS_TITLE' | translate }}</h2>
     </div>
 
     <div class="services-grid" style="grid-template-columns: repeat(2, 1fr);">
         <div class="service-card" style="border-top: 5px solid var(--primary-navy);">
             <div class="service-details">
                 <div class="service-icon" style="position: static; margin-bottom: 20px;">🔍</div>
-                <h3>1. القسطرة التشخيصية</h3>
-                <p>تستخدم فقط كعملية استكشاف وتقييم لبيان ما بداخل الشرايين بدقة عبر شاشة الأشعة.</p>
+                <h3>{{ 'CATHTYPES.DIAG_TITLE_2' | translate }}</h3>
+                <p>{{ 'CATHTYPES.DIAG_DESC_2' | translate }}</p>
                 <ul class="custom-list">
-                    <li>تحديد أماكن انسداد الشرايين وتضيقها.</li>
-                    <li>قياس كمية الأكسجين في القلب.</li>
-                    <li>تقييم قدرة القلب على ضخ الدم.</li>
-                    <li>اكتشاف عيوب صمامات القلب وتمددها.</li>
+                    <li>{{ 'CATHTYPES.DIAG_LIST2_1' | translate }}</li>
+                    <li>{{ 'CATHTYPES.DIAG_LIST2_2' | translate }}</li>
+                    <li>{{ 'CATHTYPES.DIAG_LIST2_3' | translate }}</li>
+                    <li>{{ 'CATHTYPES.DIAG_LIST2_4' | translate }}</li>
                 </ul>
             </div>
         </div>
@@ -53,13 +53,13 @@
         <div class="service-card" style="border-top: 5px solid var(--primary-red);">
             <div class="service-details">
                 <div class="service-icon" style="position: static; margin-bottom: 20px;">🛠️</div>
-                <h3>2. القسطرة العلاجية</h3>
-                <p>إجراء طبي متكامل يهدف لإصلاح الضرر المكتشف فوراً دون الحاجة لجراحة القلب المفتوح.</p>
+                <h3>{{ 'CATHTYPES.THERA_TITLE' | translate }}</h3>
+                <p>{{ 'CATHTYPES.THERA_DESC' | translate }}</p>
                 <ul class="custom-list">
-                    <li>توسيع الشرايين الضيقة باستخدام البالون.</li>
-                    <li>زرع الشبكات أو الدعامات (Stents) لإبقاء الشرايين مفتوحة.</li>
-                    <li>إصلاح صمامات القلب المتضررة أو استبدالها.</li>
-                    <li>علاج عيوب القلب الخلقية بتركيب سدادات خاصة.</li>
+                    <li>{{ 'CATHTYPES.THERA_LIST1' | translate }}</li>
+                    <li>{{ 'CATHTYPES.THERA_LIST2' | translate }}</li>
+                    <li>{{ 'CATHTYPES.THERA_LIST3' | translate }}</li>
+                    <li>{{ 'CATHTYPES.THERA_LIST4' | translate }}</li>
                 </ul>
             </div>
         </div>

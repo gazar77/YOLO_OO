@@ -2,6 +2,7 @@ import { Component } from '@angular/core';
 import { Router } from '@angular/router';
 
 import { HttpClient } from '@angular/common/http';
+import { TranslateService } from '@ngx-translate/core';
 
 @Component({
   selector: 'app-upload',
@@ -17,7 +18,8 @@ export class UploadComponent {
 
   constructor(
     private router: Router,
-    private http: HttpClient
+    private http: HttpClient,
+    private translate: TranslateService
   ) { }
 
   onFileSelected(event: any) {
@@ -35,7 +37,7 @@ export class UploadComponent {
 
   sendImage() {
     if (!this.selectedFile) {
-      alert('اختار صورة الأول');
+      this.translate.get('UPLOAD.SELECT_PROMPT').subscribe(msg => alert(msg));
       return;
     }
 
@@ -55,7 +57,7 @@ export class UploadComponent {
       error: (err) => {
         console.error('Error:', err);
         this.loading = false;
-        alert('حدث خطأ أثناء التحليل: ' + (err.message || 'Server Error'));
+        this.translate.get('UPLOAD.ERROR_MSG').subscribe(msg => alert(msg + ': ' + (err.message || 'Server Error')));
       }
     });
   }

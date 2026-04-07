@@ -2,11 +2,11 @@
     <div class="medical-hero">
         <div class="hero-content">
             <span class="pulse-badge">
-                <span class="pulse-dot"></span> المستقبل الطبي
+                <span class="pulse-dot"></span> {{ 'AI.BADGE' | translate }}
             </span>
-            <h1 class="hero-title">الذكاء الاصطناعي وكشف التضييق</h1>
+            <h1 class="hero-title">{{ 'AI.TITLE' | translate }}</h1>
             <p class="hero-desc">
-                كيف يستخدم AngioLens أحدث خوارزميات الذكاء الاصطناعي (YOLOv) لتوفر للأطباء نظرة أدق وأسرع على شرايين القلب لخفض نسبة الأخطاء.
+                {{ 'AI.DESC' | translate }}
             </p>
         </div>
         <div class="hero-visual">
@@ -17,20 +17,20 @@
 
 <div class="services-container">
     <div class="section-title-wrapper">
-        <h2 class="main-heading">كيف يعمل YOLOv؟</h2>
-        <p class="sub-heading">تقنية "You Only Look Once" الإصدار الحادي عشر تمثل طفرة في الرؤية الحاسوبية.</p>
+        <h2 class="main-heading">{{ 'AI.HOW_YOLO_TITLE' | translate }}</h2>
+        <p class="sub-heading">{{ 'AI.HOW_YOLO_SUB' | translate }}</p>
     </div>
 
     <div class="process-wrapper" style="grid-template-columns: 1fr 1.5fr; gap: 40px; background: white; padding: 40px; border-radius: 24px; box-shadow: var(--shadow-sm);">
         <div class="theory-text">
-            <h3 style="color: var(--primary-navy); margin-bottom: 20px;">الأساس العلمي للنموذج</h3>
+            <h3 style="color: var(--primary-navy); margin-bottom: 20px;">{{ 'AI.THEORY_TITLE' | translate }}</h3>
             <p style="text-align: justify; line-height: 1.8;">
-                يعتمد YOLOv على شبكات عصبية تلافيفية (CNN) عميقة تقوم بقسمة الصورة إلى شبكة (Grid). يتم التنبؤ بصناديق الإحاطة (Bounding Boxes) وفئات الأشياء (Stenosis) في خطوة واحدة فقط، مما يجعله أسرع بمراحل من الطرق التقليدية التي تحلل الصورة عدة مرات.
+                {{ 'AI.THEORY_P' | translate }}
             </p>
             <ul style="margin-top: 20px; color: var(--text-muted); list-style: none;">
-                <li style="margin-bottom: 10px;">✅ <strong>دقة التمركز:</strong> تحديد موقع التضييق بالبكسل.</li>
-                <li style="margin-bottom: 10px;">✅ <strong>الزمن الحقيقي:</strong> القدرة على معالجة الفيديو المباشر مستقبلاً.</li>
-                <li style="margin-bottom: 10px;">✅ <strong>تعدد المهام:</strong> فرز أنواع الانسدادات المختلفة في وقت واحد.</li>
+                <li style="margin-bottom: 10px;">✅ <strong>{{ 'AI.FEATURE_PRECISION' | translate }}</strong></li>
+                <li style="margin-bottom: 10px;">✅ <strong>{{ 'AI.FEATURE_REALTIME' | translate }}</strong></li>
+                <li style="margin-bottom: 10px;">✅ <strong>{{ 'AI.FEATURE_MULTITASK' | translate }}</strong></li>
             </ul>
         </div>
         <div class="theory-visual">
@@ -39,32 +39,32 @@
     </div>
 
     <div class="section-title-wrapper" style="margin-top: 80px;">
-        <h2 class="main-heading" style="font-size: 2.2rem;">لماذا YOLOv؟</h2>
-        <p class="sub-heading">تقنية ثورية تحدد مناطق التشخيص من نظرة واحدة وبسرعة فائقة.</p>
+        <h2 class="main-heading" style="font-size: 2.2rem;">{{ 'AI.WHY_YOLO_TITLE' | translate }}</h2>
+        <p class="sub-heading">{{ 'AI.WHY_YOLO_SUB' | translate }}</p>
     </div>
 
     <div class="services-grid">
         <div class="service-card">
             <div class="service-details" style="text-align: center;">
                 <div class="service-icon" style="position: static; margin: 0 auto 20px;">⚡</div>
-                <h3>سرعة فائقة</h3>
-                <p>تحليل الصورة كاملاً في أقل من 30 ثانية لتسهيل اتخاذ قرار فوري في الحالات الحرجة.</p>
+                <h3>{{ 'AI.FAST_TITLE' | translate }}</h3>
+                <p>{{ 'AI.FAST_DESC' | translate }}</p>
             </div>
         </div>
 
         <div class="service-card">
             <div class="service-details" style="text-align: center;">
                 <div class="service-icon" style="position: static; margin: 0 auto 20px;">🎯</div>
-                <h3>دقة 98%</h3>
-                <p>نتائج موثوقة جداً تقلل من أخطاء الرؤية البشرية الناتجة عن إجهاد أطباء الطوارئ.</p>
+                <h3>{{ 'AI.ACCURACY_TITLE' | translate }}</h3>
+                <p>{{ 'AI.ACCURACY_DESC' | translate }}</p>
             </div>
         </div>
 
         <div class="service-card">
             <div class="service-details" style="text-align: center;">
                 <div class="service-icon" style="position: static; margin: 0 auto 20px;">📊</div>
-                <h3>تحليل شامل</h3>
-                <p>يكتشف عدة مناطق تضييق مع حساب نسبة الثقة لكل منطقة بدقة واضحة.</p>
+                <h3>{{ 'AI.COMPREHENSIVE_TITLE' | translate }}</h3>
+                <p>{{ 'AI.COMPREHENSIVE_DESC' | translate }}</p>
             </div>
         </div>
     </div>
@@ -74,23 +74,23 @@
 <div class="process-section modern-bg">
     <div class="process-wrapper">
         <div class="process-text">
-            <h2>كيف يعمل التدريب؟</h2>
-            <p>تدريب متقدم استعان بآلاف الصور والبيانات المتخصصة من أطباء قلب.</p>
+            <h2>{{ 'AI.TRAINING_TITLE' | translate }}</h2>
+            <p>{{ 'AI.TRAINING_SUB' | translate }}</p>
         </div>
         <div class="process-steps">
             <div class="p-step">
                 <div class="p-icon">1</div>
-                <h4>جمع 10K صورة</h4>
+                <h4>{{ 'AI.STEP1' | translate }}</h4>
             </div>
             <div class="p-line"></div>
             <div class="p-step active-step">
                 <div class="p-icon">2</div>
-                <h4>تعليم يدوي (50+ طبيب)</h4>
+                <h4>{{ 'AI.STEP2' | translate }}</h4>
             </div>
             <div class="p-line"></div>
             <div class="p-step">
                 <div class="p-icon">3</div>
-                <h4>تدريب +500 ساعة</h4>
+                <h4>{{ 'AI.STEP3' | translate }}</h4>
             </div>
         </div>
     </div>
@@ -98,27 +98,27 @@
 
 <div class="services-container">
     <div class="section-title-wrapper">
-        <h2 class="main-heading">ماذا نكتشف تحديداً؟</h2>
+        <h2 class="main-heading">{{ 'AI.WHAT_WE_DETECT' | translate }}</h2>
     </div>
     
     <div class="services-grid" style="grid-template-columns: repeat(2, 1fr);">
         <div class="service-card" style="flex-direction: row; align-items: center; padding: 20px;">
             <div class="service-icon" style="position: static; margin: 0; flex-shrink: 0;">📍</div>
             <div style="margin-right: 20px; text-align: right; direction: rtl;">
-                <h3>موقع التضييق</h3>
-                <p>يحدد النظام مكان التضييق بالضبط داخل الشريان.</p>
+                <h3>{{ 'AI.LOC_TITLE' | translate }}</h3>
+                <p>{{ 'AI.LOC_DESC' | translate }}</p>
             </div>
         </div>
         <div class="service-card" style="flex-direction: row; align-items: center; padding: 20px;">
             <div class="service-icon" style="position: static; margin: 0; flex-shrink: 0;">📏</div>
             <div style="margin-right: 20px; text-align: right; direction: rtl;">
-                <h3>نسبة التضييق</h3>
-                <p>تقدير نسبة الانسداد لمعرفة هل المريض يحتاج إغلاق طارئ؟</p>
+                <h3>{{ 'AI.PERCENT_TITLE' | translate }}</h3>
+                <p>{{ 'AI.PERCENT_DESC' | translate }}</p>
             </div>
         </div>
     </div>
     
     <div class="cta-section" style="text-align: center; margin-top: 80px;">
-        <button routerLink="/upload" class="action-btn primary-action">جرب النظام الآن لمعاينة القدرات →</button>
+        <button routerLink="/upload" class="action-btn primary-action">{{ 'AI.CTA_BTN' | translate }}</button>
     </div>
 </div>

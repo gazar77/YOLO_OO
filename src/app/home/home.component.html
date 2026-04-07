@@ -2,38 +2,36 @@
     <div class="medical-hero">
         <div class="hero-content">
             <span class="pulse-badge">
-                <span class="pulse-dot"></span> نظام الذكاء الاصطناعي الأحدث
+                <span class="pulse-dot"></span> {{ 'HOME.HERO_BADGE' | translate }}
             </span>
-            <h1 class="hero-title">Angio<span class="highlight">Lens</span></h1>
-            <p class="hero-desc">
-                النظام الأذكى والأدق عالمياً للكشف المبكر عن تضييق الشرايين القلبية. يجمع بين تقنيات YOLOv المتقدمة والخبرة الطبية ليوفر لك تقييماً فورياً بأعلى مقاييس الجودة والدقة التقنية.
-            </p>
+            <h1 class="hero-title">{{ 'HOME.HERO_TITLE_PREFIX' | translate }}<span class="highlight">{{ 'HOME.HERO_TITLE_HIGHLIGHT' | translate }}</span></h1>
+            <p class="hero-desc">{{ 'HOME.HERO_DESC' | translate }}</p>
             <div class="hero-actions">
                 <button routerLink="/upload" class="action-btn primary-action">
-                    ابدأ التحليل الآن 
+                    {{ 'HOME.BTN_START' | translate }}
                     <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor">
                         <path d="M5 12h14M12 5l7 7-7 7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
                     </svg>
                 </button>
                 <button routerLink="/treatment-methods" class="action-btn secondary-action">
-                    طرق العلاج
+                    {{ 'HOME.BTN_TREATMENT' | translate }}
                 </button>
             </div>
             
             <div class="trust-metrics">
                 <div class="trust-item">
                     <h4>98%</h4>
-                    <p>دقة الكشف</p>
+                    <p>{{ 'HOME.METRIC_ACCURACY' | translate }}</p>
                 </div>
                 <div class="trust-divider"></div>
                 <div class="trust-item">
                     <h4>&lt;30s</h4>
-                    <p>سرعة التحليل</p>
+                    <p>{{ 'HOME.METRIC_SPEED' | translate }}</p>
                 </div>
                 <div class="trust-divider"></div>
                 <div class="trust-item">
                     <h4>AI</h4>
-                    <p>YOLOv</p>
+                    <p>{{ 'HOME.METRIC_AI' | translate }}</p>
                 </div>
             </div>
         </div>
@@ -43,8 +41,8 @@
             <div class="floating-card">
                 <div class="icon-check">✓</div>
                 <div>
-                    <strong>فحص فوري</strong>
-                    <span>تم التحليل بنجاح</span>
+                    <strong>{{ 'HOME.CARD_SCAN' | translate }}</strong>
+                    <span>{{ 'HOME.CARD_SUCCESS' | translate }}</span>
                 </div>
             </div>
         </div>
@@ -53,20 +51,20 @@
 
 <div class="services-container">
     <div class="section-title-wrapper">
-        <h2 class="main-heading">خدمات Angio<span class="highlight">Lens</span> المتكاملة</h2>
-        <p class="sub-heading">نقدم لك منظومة طبية إلكترونية متكاملة لتبسيط عملية التشخيص.</p>
+        <h2 class="main-heading">{{ 'HOME.SERVICES_TITLE' | translate }}</h2>
+        <p class="sub-heading">{{ 'HOME.SERVICES_SUB' | translate }}</p>
     </div>
 
     <div class="services-grid">
         <!-- Card 1 -->
         <div class="service-card" routerLink="/ai-detection">
             <div class="service-img-container">
-                <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?q=80&w=800&auto=format&fit=crop" alt="AI Detection">
+                <img src="/ai_analysis_service.png" alt="AI Detection">
             </div>
             <div class="service-details">
                 <div class="service-icon">🔬</div>
-                <h3>التحليل بالذكاء الاصطناعي</h3>
-                <p>رفع وتحليل صور القسطرة باستخدام خوارزميات الذكاء الاصطناعي لتحديد أماكن التضييق بدقة.</p>
+                <h3>{{ 'HOME.SRV1_TITLE' | translate }}</h3>
+                <p>{{ 'HOME.SRV1_DESC' | translate }}</p>
             </div>
         </div>
 
@@ -77,8 +75,8 @@
             </div>
             <div class="service-details">
                 <div class="service-icon">🫀</div>
-                <h3>أنواع القسطرة</h3>
-                <p>مكتبة معلوماتية تشرح تفاصيل أنواع القسطرة القلبية لتوعية المريض والطبيب على حد سواء.</p>
+                <h3>{{ 'HOME.SRV2_TITLE' | translate }}</h3>
+                <p>{{ 'HOME.SRV2_DESC' | translate }}</p>
             </div>
         </div>
 
@@ -89,8 +87,8 @@
             </div>
             <div class="service-details">
                 <div class="service-icon">📈</div>
-                <h3>تقارير ونتائج دقيقة</h3>
-                <p>احصل على تقرير مفصل بجميع مناطق التضييق ونسبتها مدعوم بالصور التحليلية.</p>
+                <h3>{{ 'HOME.SRV3_TITLE' | translate }}</h3>
+                <p>{{ 'HOME.SRV3_DESC' | translate }}</p>
             </div>
         </div>
     </div>
@@ -98,23 +96,23 @@
     <!-- New Enrichment Section: Why Choose Us -->
     <div class="process-section modern-bg" style="background: white; margin-top: 100px; border-radius: 40px; border: 1px solid rgba(26,43,76,0.05);">
         <div class="section-title-wrapper" style="margin-bottom: 40px; padding-top: 50px;">
-            <h2 class="main-heading">لماذا تختار AngioLens؟</h2>
+            <h2 class="main-heading">{{ 'HOME.WHY_TITLE' | translate }}</h2>
         </div>
         <div class="services-grid" style="padding: 0 40px 60px;">
             <div class="service-card" style="box-shadow: none; border: none; background: transparent;">
                 <div style="font-size: 2.5rem; margin-bottom: 15px;">🛡️</div>
-                <h3 style="color: var(--primary-navy);">دقة سريرية</h3>
-                <p>تم تدريب النموذج على آلاف الصور الطبية الحقيقية لضمان أعلى مستويات الأمان والدقة.</p>
+                <h3 style="color: var(--primary-navy);">{{ 'HOME.WHY1_TITLE' | translate }}</h3>
+                <p>{{ 'HOME.WHY1_DESC' | translate }}</p>
             </div>
             <div class="service-card" style="box-shadow: none; border: none; background: transparent;">
                 <div style="font-size: 2.5rem; margin-bottom: 15px;">🚀</div>
-                <h3 style="color: var(--primary-navy);">تحليل استباقي</h3>
-                <p>تنبيه الأطباء لمناطق الخطورة قبل تفاقم الحالة، مما يساهم في إنقاذ الأرواح.</p>
+                <h3 style="color: var(--primary-navy);">{{ 'HOME.WHY2_TITLE' | translate }}</h3>
+                <p>{{ 'HOME.WHY2_DESC' | translate }}</p>
             </div>
             <div class="service-card" style="box-shadow: none; border: none; background: transparent;">
                 <div style="font-size: 2.5rem; margin-bottom: 15px;">💻</div>
-                <h3 style="color: var(--primary-navy);">سهولة التكامل</h3>
-                <p>واجهة برمجية تسمح بالربط المستقبلي مع أنظمة المستشفيات (HIS) بسهولة تامة.</p>
+                <h3 style="color: var(--primary-navy);">{{ 'HOME.WHY3_TITLE' | translate }}</h3>
+                <p>{{ 'HOME.WHY3_DESC' | translate }}</p>
             </div>
         </div>
     </div>
@@ -123,26 +121,26 @@
 <div class="process-section">
     <div class="process-wrapper">
         <div class="process-text">
-            <h2>كيف يعمل النظام؟</h2>
-            <p>٣ خطوات بسيطة للحصول على النتيجة</p>
+            <h2>{{ 'HOME.WORKFLOW_TITLE' | translate }}</h2>
+            <p>{{ 'HOME.WORKFLOW_SUB' | translate }}</p>
         </div>
         <div class="process-steps">
             <div class="p-step">
                 <div class="p-icon">1</div>
-                <h4>رفع الصورة</h4>
-                <span>صيغة PNG، JPEG</span>
+                <h4>{{ 'HOME.STEP1' | translate }}</h4>
+                <span>{{ 'HOME.FORMATS' | translate }}</span>
             </div>
             <div class="p-line"></div>
             <div class="p-step active-step">
                 <div class="p-icon">2</div>
-                <h4>التحليل الذكي</h4>
+                <h4>{{ 'HOME.STEP2' | translate }}</h4>
                 <span>YOLOv Processing</span>
             </div>
             <div class="p-line"></div>
             <div class="p-step">
                 <div class="p-icon">3</div>
-                <h4>النتيجة الفوريه</h4>
-                <span>استلام التقرير</span>
+                <h4>{{ 'HOME.STEP3' | translate }}</h4>
+                <span>{{ 'HOME.STEP3_DESC' | translate }}</span>
             </div>
         </div>
     </div>

@@ -2,11 +2,11 @@
     <div class="medical-hero">
         <div class="hero-content">
             <span class="pulse-badge">
-                <span class="pulse-dot"></span> العلاج والتعافي
+                <span class="pulse-dot"></span> {{ 'TREATMENT.BADGE' | translate }}
             </span>
-            <h1 class="hero-title">طرق العلاج الحديثة</h1>
+            <h1 class="hero-title">{{ 'TREATMENT.TITLE' | translate }}</h1>
             <p class="hero-desc">
-                بفضل التكنولوجيا الطبية، أصبح إصلاح انسداد الشرايين أسهل من أي وقت مضى. اكتشف طرق العلاج الفعالة باستخدام البالونات والدعامات الطبية المتقدمة والتشخيص بالذكاء الاصطناعي.
+                {{ 'TREATMENT.DESC' | translate }}
             </p>
         </div>
         <div class="hero-visual">
@@ -20,48 +20,48 @@
     <div class="process-section modern-bg" style="background: var(--primary-navy); color: white; margin-top: 80px; border-radius: 30px; padding: 60px;">
         <div class="process-wrapper" style="grid-template-columns: 1fr;">
             <div class="process-text text-center">
-                <h2>تقنيات الدعامات الحديثة</h2>
-                <p style="color: rgba(255,255,255,0.7); margin-bottom: 40px;">نستخدم أحدث ما توصل إليه الطب في اختيار نوع الدعامة المناسب.</p>
+                <h2>{{ 'TREATMENT.STENT_TECH_TITLE' | translate }}</h2>
+                <p style="color: rgba(255,255,255,0.7); margin-bottom: 40px;">{{ 'TREATMENT.STENT_TECH_SUB' | translate }}</p>
             </div>
             <div class="services-grid" style="grid-template-columns: 1fr 1fr;">
                 <div class="service-card" style="background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1);">
                     <div style="padding: 25px;">
-                        <h4 style="color: white; margin-bottom: 10px;">الدعامات الدوائية (DES)</h4>
-                        <p style="color: rgba(255,255,255,0.6); font-size: 0.9rem;">تفرز مادة تمنع إعادة انسداد الشريان مرة أخرى، وهي الخيار الأفضل لمعظم الحالات.</p>
+                        <h4 style="color: white; margin-bottom: 10px;">{{ 'TREATMENT.DES_TITLE' | translate }}</h4>
+                        <p style="color: rgba(255,255,255,0.6); font-size: 0.9rem;">{{ 'TREATMENT.DES_DESC' | translate }}</p>
                     </div>
                 </div>
                 <div class="service-card" style="background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1);">
                     <div style="padding: 25px;">
-                        <h4 style="color: white; margin-bottom: 10px;">الدعامات المعدنية (BMS)</h4>
-                        <p style="color: rgba(255,255,255,0.6); font-size: 0.9rem;">تستخدم في حالات خاصة تتطلب فترات أقصر من أدوية السيولة بعد العملية.</p>
+                        <h4 style="color: white; margin-bottom: 10px;">{{ 'TREATMENT.BMS_TITLE' | translate }}</h4>
+                        <p style="color: rgba(255,255,255,0.6); font-size: 0.9rem;">{{ 'TREATMENT.BMS_DESC' | translate }}</p>
                     </div>
                 </div>
             </div>
         </div>
     </div>
     <div class="section-title-wrapper">
-        <h2 class="main-heading">أحدث التدخلات العلاجية</h2>
+        <h2 class="main-heading">{{ 'TREATMENT.INTERVENTIONS_TITLE' | translate }}</h2>
     </div>
 
     <div class="services-grid" style="grid-template-columns: repeat(3, 1fr);">
         <div class="service-card">
             <div class="service-details">
-                <h3 style="color: var(--primary-red); text-align: center;">البالون الطبي</h3>
-                <p style="text-align: center;">نفخ بالون دقيق جداً داخل الشريان لدفع الترسبات المسببة للانسداد نحو الجدران ولتوسيع المجرى الدموي بشكل فعال.</p>
+                <h3 style="color: var(--primary-red); text-align: center;">{{ 'TREATMENT.BALLOON_TITLE' | translate }}</h3>
+                <p style="text-align: center;">{{ 'TREATMENT.BALLOON_DESC' | translate }}</p>
             </div>
         </div>
 
         <div class="service-card">
             <div class="service-details">
-                <h3 style="color: var(--primary-navy); text-align: center;">زرع الدعامات (Stents)</h3>
-                <p style="text-align: center;">إدخال شبكة معدنية صغيرة تظل في الشريان للأبد لتمنع انسداده مرة أخرى. الدعامات الحديثة تصدر دوائاً لمنع التضييق.</p>
+                <h3 style="color: var(--primary-navy); text-align: center;">{{ 'TREATMENT.STENTS_TITLE' | translate }}</h3>
+                <p style="text-align: center;">{{ 'TREATMENT.STENTS_DESC' | translate }}</p>
             </div>
         </div>
 
         <div class="service-card">
             <div class="service-details">
-                <h3 style="color: #0A9396; text-align: center;">العلاجات الدوائية</h3>
-                <p style="text-align: center;">الأدوية المسيلة للدم والأدوية التي تتحكم في مستويات الكوليسترول وضغط الدم تعتبر جزءاً لا يتجزأ من التعافي ومنع الانسداد.</p>
+                <h3 style="color: #0A9396; text-align: center;">{{ 'TREATMENT.MEDS_TITLE' | translate }}</h3>
+                <p style="text-align: center;">{{ 'TREATMENT.MEDS_DESC' | translate }}</p>
             </div>
         </div>
     </div>
@@ -70,19 +70,19 @@
 <div class="process-section modern-bg">
     <div class="process-wrapper" style="grid-template-columns: 1fr;">
         <div class="process-text text-center" style="margin-bottom: 40px;">
-            <h2 style="text-align: center;">كيف يساهم AngioLens في العلاج؟</h2>
+            <h2 style="text-align: center;">{{ 'TREATMENT.CONTRIBUTION_TITLE' | translate }}</h2>
         </div>
         <div class="services-grid" style="grid-template-columns: repeat(2, 1fr); max-width: 900px; margin: 0 auto; gap: 30px;">
             <div class="service-card" style="background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.2) !important;">
                 <div class="service-details">
-                    <h3 style="color: white; font-size: 1.3rem;">تسريع قرار الاستجابة</h3>
-                    <p style="color: rgba(255,255,255,0.8); margin: 0;">يكتشف النظام منطقة الاحتياج للبالون أو الدعامة بثوان مما يوفر على أطباء الطوارئ وقت التقييم اليدوي للصور.</p>
+                    <h3 style="color: white; font-size: 1.3rem;">{{ 'TREATMENT.SPEED_TITLE' | translate }}</h3>
+                    <p style="color: rgba(255,255,255,0.8); margin: 0;">{{ 'TREATMENT.SPEED_DESC' | translate }}</p>
                 </div>
             </div>
             <div class="service-card" style="background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.2) !important;">
                 <div class="service-details">
-                    <h3 style="color: white; font-size: 1.3rem;">زيادة دقة التشخيص</h3>
-                    <p style="color: rgba(255,255,255,0.8); margin: 0;">يوفر قياسات رقمية بنسب الانسداد، مما يساعد في اتخاذ القرار الأمثل لحجم الدعامة المطلوبة.</p>
+                    <h3 style="color: white; font-size: 1.3rem;">{{ 'AI.ACCURACY_TITLE' | translate }}</h3>
+                    <p style="color: rgba(255,255,255,0.8); margin: 0;">{{ 'TREATMENT.ACCURACY_DESC_2' | translate }}</p>
                 </div>
             </div>
         </div>

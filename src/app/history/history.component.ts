@@ -1,4 +1,5 @@
-import { Component } from '@angular/core';
+import { Component, OnInit } from '@angular/core';
+import { TranslateService } from '@ngx-translate/core';
 
 @Component({
   selector: 'app-history',
@@ -6,10 +7,12 @@ import { Component } from '@angular/core';
   templateUrl: './history.component.html',
   styleUrls: ['./history.component.css']
 })
-export class HistoryComponent {
+export class HistoryComponent implements OnInit {
 
   history: any[] = [];
   loading = true;
+
+  constructor(private translate: TranslateService) {}
 
   ngOnInit(): void {
     this.loadHistory();
@@ -54,39 +57,43 @@ export class HistoryComponent {
   // حذف عنصر واحد من History
   // ======================
   deleteHistoryItem(id: string) {
-    if (!confirm("هل أنت متأكد أنك تريد حذف هذا التحليل؟")) return;
+    this.translate.get('HISTORY.DELETE_CONFIRM').subscribe(msg => {
+      if (!confirm(msg)) return;
 
-    fetch(`http://127.0.0.1:8000/history/${id}`, { method: 'DELETE' })
-      .then(res => res.json())
-      .then(data => {
-        console.log(data.message);
-        // تحديث الـ Frontend بدون إعادة تحميل الصفحة
-        this.history = this.history.filter(item => item.id !== id);
-      })
-      .catch(err => {
-        console.error(err);
-        alert("حدث خطأ أثناء الحذف!");
-      });
+      fetch(`http://127.0.0.1:8000/history/${id}`, { method: 'DELETE' })
+        .then(res => res.json())
+        .then(data => {
+          console.log(data.message);
+          // تحديث الـ Frontend بدون إعادة تحميل الصفحة
+          this.history = this.history.filter(item => item.id !== id);
+        })
+        .catch(err => {
+          console.error(err);
+          this.translate.get('HISTORY.DELETE_ERROR').subscribe(alertMsg => alert(alertMsg));
+        });
+    });
   }
 
   // ======================
   // مسح كل History
   // ======================
   clearHistory() {
-    if (!confirm("هل أنت متأكد أنك تريد مسح كل التحاليل؟")) return;
+    this.translate.get('HISTORY.CLEAR_CONFIRM').subscribe(msg => {
+      if (!confirm(msg)) return;
 
-    fetch('http://127.0.0.1:8000/history', { method: 'DELETE' })
-      .then(res => {
-        if (res.ok) {
-          this.history = []; // تنظيف الـ Frontend
-          alert("تم مسح كل التحاليل بنجاح!");
-        } else {
-          alert("حدث خطأ أثناء المسح!");
-        }
-      })
-      .catch(err => {
-        console.error(err);
-        alert("حدث خطأ أثناء المسح!");
-      });
+      fetch('http://127.0.0.1:8000/history', { method: 'DELETE' })
+        .then(res => {
+          if (res.ok) {
+            this.history = []; // تنظيف الـ Frontend
+            this.translate.get('HISTORY.CLEAR_SUCCESS').subscribe(alertMsg => alert(alertMsg));
+          } else {
+            this.translate.get('HISTORY.CLEAR_ERROR').subscribe(alertMsg => alert(alertMsg));
+          }
+        })
+        .catch(err => {
+          console.error(err);
+          this.translate.get('HISTORY.CLEAR_ERROR').subscribe(alertMsg => alert(alertMsg));
+        });
+    });
   }
 }

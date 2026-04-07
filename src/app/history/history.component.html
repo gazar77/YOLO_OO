@@ -2,9 +2,9 @@
     <div class="medical-hero">
         <div class="hero-content" style="text-align: center;">
             <span class="pulse-badge" style="margin: 0 auto 20px;">
-                <span class="pulse-dot"></span> السجل الطبي
+                <span class="pulse-dot"></span> {{ 'HISTORY.BADGE' | translate }}
             </span>
-            <h1 class="hero-title" style="font-size: 3rem;">سجل الفحوصات السابقة</h1>
+            <h1 class="hero-title" style="font-size: 3rem;">{{ 'HISTORY.TITLE' | translate }}</h1>
         </div>
     </div>
 </div>
@@ -13,14 +13,14 @@
     
     <div class="processing-state" *ngIf="loading">
         <div class="loader-ring"></div>
-        <h3>يتم تحميل الدفاتر الطبية...</h3>
+        <h3>{{ 'HISTORY.LOADING' | translate }}</h3>
     </div>
 
     <div class="upload-zone-wrapper text-center" *ngIf="!loading && history.length === 0">
         <div class="upload-icon">📂</div>
-        <h3 style="color: var(--primary-navy);">لا توجد فحوصات سابقة</h3>
-        <p class="muted-text">عندما تقوم بإجراء تحليلات باستخدام الذكاء الاصطناعي، سيتم حفظ سجلها هنا تلقائياً لتقارنها لاحقاً.</p>
-        <button routerLink="/upload" class="action-btn primary-action mt-3">تشخيص أول صورة الآن</button>
+        <h3 style="color: var(--primary-navy);">{{ 'HISTORY.EMPTY_TITLE' | translate }}</h3>
+        <p class="muted-text">{{ 'HISTORY.EMPTY_DESC' | translate }}</p>
+        <button routerLink="/upload" class="action-btn primary-action mt-3">{{ 'HISTORY.EMPTY_BTN' | translate }}</button>
     </div>
 
     <div class="services-grid" *ngIf="!loading && history.length > 0">
@@ -34,7 +34,7 @@
                     🕒 {{ item.date | date:'short' }}
                 </div>
                 
-                <h4 style="margin: 15px 0;">أبرز الاكتشافات:</h4>
+                <h4 style="margin: 15px 0;">{{ 'HISTORY.DISCOVERIES' | translate }}</h4>
                 <div class="history-detections">
                     <div class="history-badge" *ngFor="let det of item.detections">
                         <strong>{{ det.class }}</strong> <span style="background: white; padding: 2px 6px; border-radius: 10px; font-size: 0.8rem; margin-right: 5px;">{{ det.confidence | percent:'1.0-0' }}</span>
@@ -43,7 +43,7 @@
 
                 <div class="history-actions" style="margin-top: 25px; border-top: 1px solid rgba(26,43,76,0.1); padding-top: 15px; display:flex; justify-content: flex-end;">
                     <button class="delete-btn" (click)="deleteHistoryItem(item.id)">
-                        🗑️ إزالة من السجل
+                        {{ 'HISTORY.DELETE_BTN' | translate }}
                     </button>
                 </div>
             </div>

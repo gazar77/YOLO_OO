@@ -2,9 +2,9 @@
     <div class="medical-hero">
         <div class="hero-content" style="text-align: center;">
             <span class="pulse-badge" style="margin: 0 auto 20px;">
-                <span class="pulse-dot"></span> تقرير الفحص
+                <span class="pulse-dot"></span> {{ 'RESULTS.BADGE' | translate }}
             </span>
-            <h1 class="hero-title" style="font-size: 3rem;">النتائج التقيمية للصورة</h1>
+            <h1 class="hero-title" style="font-size: 3rem;">{{ 'RESULTS.TITLE' | translate }}</h1>
         </div>
     </div>
 </div>
@@ -14,28 +14,28 @@
     <!-- Loader -->
     <div class="processing-state" *ngIf="loading">
         <div class="loader-ring"></div>
-        <h3>يتم البحث عن أدق التشوهات...</h3>
+        <h3>{{ 'RESULTS.LOADING' | translate }}</h3>
     </div>
 
     <!-- Empty State -->
     <div class="upload-zone-wrapper text-center" *ngIf="!loading && (!result || result.detections?.length === 0)">
         <div class="upload-icon">✅</div>
-        <h3 style="color: var(--primary-navy);">الشرايين تبدو في حالة جيدة!</h3>
-        <p class="muted-text">لم يكتشف النظام أي عوائق أو مناطق تضييق تتجاوز معدل الخطورة الطبيعي.</p>
-        <button routerLink="/upload" class="action-btn primary-action mt-3">تشخيص صورة جديدة</button>
+        <h3 style="color: var(--primary-navy);">{{ 'RESULTS.SUCCESS_TITLE' | translate }}</h3>
+        <p class="muted-text">{{ 'RESULTS.SUCCESS_DESC' | translate }}</p>
+        <button routerLink="/upload" class="action-btn primary-action mt-3">{{ 'RESULTS.RESCAN_BTN' | translate }}</button>
     </div>
 
     <!-- Active Result State -->
     <div class="results-dashboard" *ngIf="!loading && result && result.detections?.length > 0">
         
         <div class="result-image-panel">
-            <h3 class="panel-title">الصورة المحللة {{ result.date ? ('- ' + (result.date | date:'short')) : '' }}</h3>
+            <h3 class="panel-title">{{ 'RESULTS.ANALYZED_IMAGE' | translate }} {{ result.date ? ('- ' + (result.date | date:'short')) : '' }}</h3>
             <img *ngIf="resultImage" [src]="resultImage" alt="AI Annotated Image" class="annotated-img" />
         </div>
 
         <div class="result-data-panel">
-            <h3 class="panel-title">المناطق المكتشفة</h3>
-            <p class="muted-text">حدد النموذج {{result.detections.length}} مناطق تضييق تحتاج للمراجعة الطبية.</p>
+            <h3 class="panel-title">{{ 'RESULTS.DETECTED_REGIONS' | translate }}</h3>
+            <p class="muted-text">{{ 'RESULTS.DETECTED_COUNT_DESC' | translate : {count: result.detections.length} }}</p>
 
             <div class="detections-list">
                 <div class="detection-item" *ngFor="let det of result.detections; let i = index">
@@ -51,10 +51,10 @@
 
             <!-- New Helper Note -->
             <div class="info-note" style="margin-top: 30px; background: rgba(26,43,76,0.03); padding: 15px; border-radius: 10px; font-size: 0.85rem; border-right: 4px solid var(--primary-navy);">
-                💡 <strong>ملاحظة تقنية:</strong> نسبة الثقة تعبر عن مدى تأكد نظام الذكاء الاصطناعي من وجود التضييق في هذه المنطقة بناءً على البيانات التي تدرب عليها.
+                💡 <strong>{{ 'RESULTS.TECH_NOTE' | translate }}</strong> {{ 'RESULTS.CONFIDENCE_EXPLAIN' | translate }}
             </div>
 
-            <button routerLink="/treatment-methods" class="action-btn primary-action mt-4" style="width: 100%; justify-content: center;">الاطلاع على الطرق العلاجية الموصى بها</button>
+            <button routerLink="/treatment-methods" class="action-btn primary-action mt-4" style="width: 100%; justify-content: center;">{{ 'RESULTS.TREATMENT_BTN' | translate }}</button>
         </div>
 
     </div>

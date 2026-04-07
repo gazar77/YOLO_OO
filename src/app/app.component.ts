@@ -1,4 +1,5 @@
 import { Component } from '@angular/core';
+import { TranslationService } from './services/translation.service';
 
 @Component({
   selector: 'app-root',
@@ -9,6 +10,8 @@ import { Component } from '@angular/core';
 export class AppComponent {
   title = 'yolo-app';
   isMenuOpen = false;
+
+  constructor(public translationService: TranslationService) {}
 
   toggleMenu() {
     this.isMenuOpen = !this.isMenuOpen;
